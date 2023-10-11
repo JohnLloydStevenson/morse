@@ -326,6 +326,14 @@
     [
       "bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b",
       ""
+    ],
+    [
+      "fc856ee8-c3d8-47ae-960c-67b19852322e",
+      "interface"
+    ],
+    [
+      "ddf7144f-f29e-4cee-8c94-a9d45bde7149",
+      "motherboard"
     ]
   ],
   "text_variables": {}
