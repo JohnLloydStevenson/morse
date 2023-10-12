@@ -334,6 +334,10 @@
     [
       "ddf7144f-f29e-4cee-8c94-a9d45bde7149",
       "motherboard"
+    ],
+    [
+      "496d5152-c75e-47fa-8ac8-26470d6ebc6e",
+      "switch_board"
     ]
   ],
   "text_variables": {}
