@@ -1,4 +1,4 @@
-22099784870631227
+22101482433045858
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -51792,6 +51792,13 @@ Potentiometer vertical Omeg PC16BU
 0
 3
 3
+Custom
+RotarySwitch_1P6T
+
+
+0
+0
+0
 Custom
 SOT-23-MMBT3904LT1
 SOT, 3 Pin (https://www.jedec.org/system/files/docs/to-236h.pdf variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py

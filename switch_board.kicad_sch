@@ -1196,8 +1196,8 @@
     (property "Sim.Pins" "1=K 2=A" (at 52.07 30.48 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid b97fee68-db4d-4933-9c26-dbe2ee68b612))
-    (pin "2" (uuid 4c79ffcf-b38b-4d54-b5d2-d73c94c2d570))
+    (pin "1" (uuid 5addecad-0bfc-4bf6-8d81-268bdd2f2d77))
+    (pin "2" (uuid 8967a124-8ada-4c63-99e4-c44b42248ac2))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
@@ -1423,8 +1423,8 @@
     (property "Sim.Pins" "1=K 2=A" (at 55.88 34.29 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid 2df7a156-2702-443a-9568-59d10ddf8b42))
-    (pin "2" (uuid 1ab1bc8d-8b3a-4845-974a-f59bbce794ce))
+    (pin "1" (uuid c438e343-5d83-481f-a552-82c1e085f57d))
+    (pin "2" (uuid 64fa0616-a659-4c09-8e72-5bc61b42b1fb))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
@@ -1452,8 +1452,8 @@
     (property "Datasheet" "~" (at 45.72 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid 6fa7afda-760b-4cf9-a980-06546a8cbed5))
-    (pin "2" (uuid 5fa7b5fc-723c-4a45-abce-c4ae1c896f55))
+    (pin "1" (uuid 0bc00f3b-2856-4397-a030-b6784e19710c))
+    (pin "2" (uuid 9f334413-3f1c-4423-b9db-2580901af21d))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
@@ -1847,8 +1847,8 @@
     (property "Datasheet" "~" (at 53.34 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid 17b476ff-61d6-45bb-bcaf-8f1692626fa2))
-    (pin "2" (uuid d8854e3d-0d6a-4b59-a64a-3daad7fd9b1d))
+    (pin "1" (uuid 565c933a-0392-4e39-bbb8-bdb0a2d981b0))
+    (pin "2" (uuid 43e73bf4-00a7-4e84-925f-c51b561fa493))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
@@ -2222,9 +2222,9 @@
     (property "Datasheet" "~" (at 45.72 36.83 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid 112931a7-474c-4fc0-a753-c6daff90e8a5))
-    (pin "2" (uuid 241333e8-a477-46db-8f61-9c55fbe08125))
-    (pin "3" (uuid a8b1c3be-c66a-4d4a-82b0-75f93de84233))
+    (pin "1" (uuid 1b2a2ffe-f3e9-4fa5-92a9-71bdc48b7bed))
+    (pin "2" (uuid 92dba5df-c4b1-415f-b17e-92583ae9fb1f))
+    (pin "3" (uuid f52f5ffd-5f89-4e69-9425-e1e27309d0d3))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
@@ -3375,7 +3375,7 @@
     (property "Datasheet" "" (at 30.48 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid bde462be-0931-43f5-8332-187d5b180911))
+    (pin "1" (uuid 50bcb01c-75fe-482f-8428-c1276340ec7f))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
@@ -3497,8 +3497,8 @@
     (property "Datasheet" "~" (at 36.83 40.64 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid 5c4ff7eb-4f71-478e-aeba-f1427fc8872e))
-    (pin "2" (uuid 729a8f81-8cd7-40de-a1ca-cd5b152a9dab))
+    (pin "1" (uuid ddff1755-c63b-43cc-b05e-7472a956a4fc))
+    (pin "2" (uuid 4baf1936-e276-4098-8a11-37db46a90fba))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
@@ -3834,9 +3834,9 @@
     (property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf" (at 36.83 49.53 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
-    (pin "1" (uuid fdd998e0-1180-4e35-8fed-7e5d7770400b))
-    (pin "2" (uuid 158f0553-464f-4e02-8c37-81e48ace9e43))
-    (pin "3" (uuid 5b823c77-3e45-469f-951e-333a79ab4644))
+    (pin "1" (uuid 516e41c1-c99c-4481-9bf3-3ebb4cf91914))
+    (pin "2" (uuid e6a59d2c-ed66-4430-9891-64c216e0759a))
+    (pin "3" (uuid c8471d33-7dfd-4a45-828f-091c82c7398a))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
@@ -4333,7 +4333,7 @@
     (property "Datasheet" "" (at 57.15 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (pin "1" (uuid b8ca316f-ed40-4816-ae72-9257aba0867e))
+    (pin "1" (uuid f36d8e56-45c9-405e-b92d-4c55f25330c9))
     (instances
       (project "morse"
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
