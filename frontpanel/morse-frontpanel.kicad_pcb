@@ -83,7 +83,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -105,7 +105,7 @@
   (footprint "" (layer "F.Cu")
     (tstamp 0ed9a5de-a44b-4d44-ab88-ed24b39a5381)
     (at 90.575 108.75)
-    (fp_text reference "" (at 0 0) (layer "F.SilkS")
+    (fp_text reference "" (at 0 0) (layer "F.SilkS") hide
         (effects (font (size 1.27 1.27) (thickness 0.15)))
       (tstamp e0b62cb7-a81b-4589-ade2-0b18eaa5ce53)
     )
@@ -122,7 +122,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 5129360b-cc73-4db0-9af8-ed2a40ff5d0e)
     )
@@ -147,7 +147,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -172,7 +172,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -197,7 +197,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -222,7 +222,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -247,7 +247,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -272,7 +272,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -297,7 +297,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -322,7 +322,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 5129360b-cc73-4db0-9af8-ed2a40ff5d0e)
     )
@@ -347,7 +347,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -372,7 +372,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -397,7 +397,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -422,7 +422,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -447,7 +447,7 @@
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 2b4414a6-eb6f-404e-a852-fb614575fd9e)
     )
@@ -472,7 +472,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -493,11 +493,11 @@
 
   (footprint "Custom:MountingHole_3.2mm_M3_Oval" (layer "F.Cu")
     (tstamp 5f1cb3ff-39f1-4434-affa-0a41a7b2a398)
-    (at 74.39 37.67)
+    (at 73.5 37.825)
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 42025e95-98bf-4d55-8537-200fed884c21)
     )
@@ -520,7 +520,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -542,7 +542,7 @@
   (footprint "" (layer "F.Cu")
     (tstamp 63906f78-4d1b-498e-91e8-cb70c40d8eec)
     (at 110.625 92.125)
-    (fp_text reference "" (at 0 0) (layer "F.SilkS")
+    (fp_text reference "" (at 0 0) (layer "F.SilkS") hide
         (effects (font (size 1.27 1.27) (thickness 0.15)))
       (tstamp c67edf00-4139-45af-b60b-1f60d6c51e50)
     )
@@ -556,7 +556,7 @@
   (footprint "" (layer "F.Cu")
     (tstamp 69964681-0061-400c-aa23-2956765958e9)
     (at 110.625 75.625)
-    (fp_text reference "" (at 0 0) (layer "F.SilkS")
+    (fp_text reference "" (at 0 0) (layer "F.SilkS") hide
         (effects (font (size 1.27 1.27) (thickness 0.15)))
       (tstamp c67edf00-4139-45af-b60b-1f60d6c51e50)
     )
@@ -573,7 +573,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -598,7 +598,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 5129360b-cc73-4db0-9af8-ed2a40ff5d0e)
     )
@@ -620,7 +620,7 @@
   (footprint "" (layer "F.Cu")
     (tstamp 7e002081-bc6f-4157-92b0-7f1216b16805)
     (at 110.625 108.7)
-    (fp_text reference "" (at 0 0) (layer "F.SilkS")
+    (fp_text reference "" (at 0 0) (layer "F.SilkS") hide
         (effects (font (size 1.27 1.27) (thickness 0.15)))
       (tstamp c67edf00-4139-45af-b60b-1f60d6c51e50)
     )
@@ -637,7 +637,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -662,7 +662,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -687,7 +687,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 5129360b-cc73-4db0-9af8-ed2a40ff5d0e)
     )
@@ -712,7 +712,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -737,7 +737,7 @@
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 2b4414a6-eb6f-404e-a852-fb614575fd9e)
     )
@@ -762,7 +762,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -787,7 +787,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -808,11 +808,11 @@
 
   (footprint "Custom:MountingHole_3.2mm_M3_Oval" (layer "F.Cu")
     (tstamp a001c680-420c-4a76-856c-478e43891d79)
-    (at 121.93 37.67)
+    (at 121.93 37.825)
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 42025e95-98bf-4d55-8537-200fed884c21)
     )
@@ -835,7 +835,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 5129360b-cc73-4db0-9af8-ed2a40ff5d0e)
     )
@@ -860,7 +860,7 @@
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 2b4414a6-eb6f-404e-a852-fb614575fd9e)
     )
@@ -885,7 +885,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -910,7 +910,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "H1" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "H1" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp d08dc62a-c5e6-4d01-bdda-89d399bde96d)
     )
@@ -935,7 +935,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -960,7 +960,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -985,7 +985,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -1010,7 +1010,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -1035,7 +1035,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp c49cbafa-155e-4cd5-b824-cbc56c0fc8c6)
     )
@@ -1060,7 +1060,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -1085,7 +1085,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -1107,7 +1107,7 @@
   (footprint "" (layer "F.Cu")
     (tstamp d6679bc5-4fbb-4cbd-86c8-402b644ff454)
     (at 90.575 92.175)
-    (fp_text reference "" (at 0 0) (layer "F.SilkS")
+    (fp_text reference "" (at 0 0) (layer "F.SilkS") hide
         (effects (font (size 1.27 1.27) (thickness 0.15)))
       (tstamp e0b62cb7-a81b-4589-ade2-0b18eaa5ce53)
     )
@@ -1121,7 +1121,7 @@
   (footprint "" (layer "F.Cu")
     (tstamp e2cb64cf-b31e-4a99-be30-0ad0cfcadf8f)
     (at 90.575 75.675)
-    (fp_text reference "" (at 0 0) (layer "F.SilkS")
+    (fp_text reference "" (at 0 0) (layer "F.SilkS") hide
         (effects (font (size 1.27 1.27) (thickness 0.15)))
       (tstamp e0b62cb7-a81b-4589-ade2-0b18eaa5ce53)
     )
@@ -1138,7 +1138,7 @@
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 2b4414a6-eb6f-404e-a852-fb614575fd9e)
     )
@@ -1163,7 +1163,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -1188,7 +1188,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -1213,7 +1213,7 @@
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 42025e95-98bf-4d55-8537-200fed884c21)
     )
@@ -1236,7 +1236,7 @@
     (descr "Mounting Hole 6mm, no annular")
     (tags "mounting hole 6mm no annular")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 1dde69fa-6885-42e6-b5b8-ecc36baa6a9f)
     )
@@ -1261,7 +1261,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp c49cbafa-155e-4cd5-b824-cbc56c0fc8c6)
     )
@@ -1286,7 +1286,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -1311,7 +1311,7 @@
     (descr "Mounting Hole 6.4mm, no annular, M6")
     (tags "mounting hole 6.4mm no annular m6")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -7.4) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 8da9b2f2-5f85-4cec-9040-2c387d34647a)
     )
@@ -1332,11 +1332,11 @@
 
   (footprint "Custom:MountingHole_3.2mm_M3_Oval" (layer "F.Cu")
     (tstamp fb41afdd-4f7c-4f60-890d-481480abd74d)
-    (at 74.39 160.65)
+    (at 73.5 160.625)
     (descr "Mounting Hole 3.2mm, no annular, M3")
     (tags "mounting hole 3.2mm no annular m3")
     (attr exclude_from_pos_files exclude_from_bom)
-    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS")
+    (fp_text reference "REF**" (at 0 -4.2) (layer "F.SilkS") hide
         (effects (font (size 1 1) (thickness 0.15)))
       (tstamp 42025e95-98bf-4d55-8537-200fed884c21)
     )
@@ -51150,6 +51150,41 @@
     (style (thickness 0.1) (arrow_length 1.27) (text_position_mode 0) (extension_height 0.58642) (extension_offset 0.5) keep_text_aligned)
   )
 
+  (zone (net 0) (net_name "") (layer "F.Cu") (tstamp a8c273a1-1fbb-45a3-b7a3-aabdb0887d40) (hatch edge 0.5)
+    (connect_pads (clearance 0.5))
+    (min_thickness 0.25) (filled_areas_thickness no)
+    (fill yes (thermal_gap 0.5) (thermal_bridge_width 0.5) (island_removal_mode 1) (island_area_min 10))
+    (polygon
+      (pts
+        (xy 54.275 35)
+        (xy 140.375 35)
+        (xy 140.375 163.525)
+        (xy 54.275 163.525)
+      )
+    )
+    (filled_polygon
+      (layer "F.Cu")
+      (island)
+      (pts
+        (xy 140.317539 35.020185)
+        (xy 140.363294 35.072989)
+        (xy 140.3745 35.1245)
+        (xy 140.3745 163.4005)
+        (xy 140.354815 163.467539)
+        (xy 140.302011 163.513294)
+        (xy 140.2505 163.5245)
+        (xy 54.3995 163.5245)
+        (xy 54.332461 163.504815)
+        (xy 54.286706 163.452011)
+        (xy 54.2755 163.4005)
+        (xy 54.2755 35.1245)
+        (xy 54.295185 35.057461)
+        (xy 54.347989 35.011706)
+        (xy 54.3995 35.0005)
+        (xy 140.2505 35.0005)
+      )
+    )
+  )
   (group "" (id e9c07e09-204b-48fa-848c-b8b7c9f27332)
     (members
       0000f9c8-00c2-4854-ade5-bf58b7c1d5c8
