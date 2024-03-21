@@ -586,6 +586,10 @@
     (stroke (width 0) (type default))
     (uuid 07a6384f-99cf-4899-83f6-a818de0d03fb)
   )
+  (wire (pts (xy 50.8 39.37) (xy 59.69 39.37))
+    (stroke (width 0) (type default))
+    (uuid 0ffa12a3-e4f9-446d-93e3-36de96f1bf54)
+  )
   (wire (pts (xy 142.24 121.92) (xy 143.51 121.92))
     (stroke (width 0) (type default))
     (uuid 1d7264eb-edb1-4262-a835-49bd5da4eb22)
@@ -797,10 +801,6 @@
   (wire (pts (xy 190.5 34.29) (xy 191.77 34.29))
     (stroke (width 0) (type default))
     (uuid fc9e6571-485a-4f31-8b1c-8bad24f796aa)
-  )
-  (wire (pts (xy 50.8 39.37) (xy 59.69 39.37))
-    (stroke (width 0) (type default))
-    (uuid fdbe9437-5b37-4e89-acd5-897d2bdead5b)
   )
 
   (global_label "STEP_IN" (shape input) (at 199.39 36.83 0) (fields_autoplaced)
@@ -1143,7 +1143,7 @@
   (symbol (lib_id "Diode:1N4148") (at 143.51 161.29 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 0120cc00-06bb-4fb3-9721-af6f2ef645f3)
-    (property "Reference" "D22" (at 142.24 153.035 0)
+    (property "Reference" "D34" (at 142.24 153.035 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 144.78 153.035 0)
@@ -1165,9 +1165,6 @@
     (pin "2" (uuid 7956f7a6-86e9-483b-bfed-0e82d501f15f))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D22") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D34") (unit 1)
         )
@@ -1178,7 +1175,7 @@
   (symbol (lib_id "Diode:1N4148") (at 52.07 30.48 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 0479c633-1d29-46c4-aafb-b05513a29af5)
-    (property "Reference" "D32" (at 50.8 22.225 0)
+    (property "Reference" "D8" (at 50.8 22.225 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 53.34 22.225 0)
@@ -1200,9 +1197,6 @@
     (pin "2" (uuid 8967a124-8ada-4c63-99e4-c44b42248ac2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D32") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D8") (unit 1)
         )
@@ -1213,7 +1207,7 @@
   (symbol (lib_id "Device:LED") (at 92.71 96.52 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 048915ec-07d6-41c5-b14a-8b6e9c4cde8b)
-    (property "Reference" "D42" (at 91.1225 90.17 0)
+    (property "Reference" "D14" (at 91.1225 90.17 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 91.1225 92.71 0)
@@ -1229,9 +1223,6 @@
     (pin "2" (uuid 15343433-84be-4f91-a4d2-5ebe06ecc55e))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D42") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D14") (unit 1)
         )
@@ -1242,7 +1233,7 @@
   (symbol (lib_id "Diode:1N4148") (at 189.23 115.57 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 069b0078-a968-4ddb-95c3-0faa230b65d3)
-    (property "Reference" "D27" (at 187.96 107.315 0)
+    (property "Reference" "D44" (at 187.96 107.315 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 190.5 107.315 0)
@@ -1264,9 +1255,6 @@
     (pin "2" (uuid 592fa2b8-4e68-41f7-9c8d-ed41229ad034))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D27") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D44") (unit 1)
         )
@@ -1277,7 +1265,7 @@
   (symbol (lib_id "power:GNDPWR") (at 33.02 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 08f5e8cf-9b59-4fbc-ae25-7a2ededbb277)
-    (property "Reference" "#PWR055" (at 27.94 96.52 0)
+    (property "Reference" "#PWR042" (at 27.94 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 29.21 96.393 90)
@@ -1292,9 +1280,6 @@
     (pin "1" (uuid e222ceeb-66ec-4565-babd-0deb35e950d5))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR055") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR042") (unit 1)
         )
@@ -1305,7 +1290,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 41.91 180.34 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 092ca6b3-050c-4c0c-beab-12a7102c55c9)
-    (property "Reference" "Q17" (at 41.91 186.69 90)
+    (property "Reference" "Q5" (at 41.91 186.69 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 41.91 189.23 90)
@@ -1322,9 +1307,6 @@
     (pin "3" (uuid 45dab93c-2d65-4a56-994a-713de392a7a8))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q17") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q5") (unit 1)
         )
@@ -1335,7 +1317,7 @@
   (symbol (lib_id "Diode:1N4148") (at 49.53 74.93 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 0c5a274f-5ab5-481b-96da-fe134cd8ac52)
-    (property "Reference" "D28" (at 48.26 66.675 0)
+    (property "Reference" "D5" (at 48.26 66.675 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 50.8 66.675 0)
@@ -1357,9 +1339,6 @@
     (pin "2" (uuid 7c27fcf2-307a-4388-8736-91fe42f69752))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D28") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D5") (unit 1)
         )
@@ -1370,7 +1349,7 @@
   (symbol (lib_id "Diode:1N4148") (at 99.06 78.74 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 0e5495d1-e42e-422e-adce-e9232a4b8da4)
-    (property "Reference" "D7" (at 99.06 72.39 0)
+    (property "Reference" "D24" (at 99.06 72.39 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 99.06 74.93 0)
@@ -1392,9 +1371,6 @@
     (pin "2" (uuid 34fd6838-e207-4d7f-9a6f-216616eb361c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D7") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D24") (unit 1)
         )
@@ -1405,7 +1381,7 @@
   (symbol (lib_id "Diode:1N4148") (at 55.88 34.29 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 0ff022e2-8c6c-4a0d-91c5-4995b60633b7)
-    (property "Reference" "D2" (at 55.88 27.94 0)
+    (property "Reference" "D12" (at 55.88 27.94 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 55.88 30.48 0)
@@ -1427,9 +1403,6 @@
     (pin "2" (uuid 64fa0616-a659-4c09-8e72-5bc61b42b1fb))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D2") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D12") (unit 1)
         )
@@ -1440,7 +1413,7 @@
   (symbol (lib_id "Device:LED") (at 45.72 52.07 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 11065910-8d0d-4994-ac25-21caa04738a0)
-    (property "Reference" "D36" (at 44.1325 45.72 0)
+    (property "Reference" "D2" (at 44.1325 45.72 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 44.1325 48.26 0)
@@ -1456,9 +1429,6 @@
     (pin "2" (uuid 9f334413-3f1c-4423-b9db-2580901af21d))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D36") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D2") (unit 1)
         )
@@ -1469,7 +1439,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 92.71 168.91 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 129492ad-ce7e-4ae5-a160-d6be0eb5e5ff)
-    (property "Reference" "SW12" (at 92.71 161.29 0)
+    (property "Reference" "SW8" (at 92.71 161.29 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 92.71 163.83 0)
@@ -1486,12 +1456,6 @@
     (pin "3" (uuid 47bc0cc8-5ac3-4e6f-9ddc-ddefb1156c93))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW12") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW8") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW8") (unit 1)
         )
@@ -1502,7 +1466,7 @@
   (symbol (lib_id "Device:R_US") (at 54.61 96.52 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 134e0a53-d2ab-4724-a67f-cc3ce54dcc17)
-    (property "Reference" "R36" (at 54.61 90.17 90)
+    (property "Reference" "R26" (at 54.61 90.17 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 54.61 92.71 90)
@@ -1518,9 +1482,6 @@
     (pin "2" (uuid b198a494-844b-47f6-9ed1-b886edfd09cb))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R36") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R26") (unit 1)
         )
@@ -1531,7 +1492,7 @@
   (symbol (lib_id "Device:R_US") (at 149.86 184.15 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1660417a-6c83-4834-ac74-b0341f62ced5)
-    (property "Reference" "R48" (at 149.86 177.8 90)
+    (property "Reference" "R44" (at 149.86 177.8 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 149.86 180.34 90)
@@ -1547,9 +1508,6 @@
     (pin "2" (uuid 10bdd583-a0cf-4af4-88c9-ec470efb22a0))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R48") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R44") (unit 1)
         )
@@ -1560,7 +1518,7 @@
   (symbol (lib_id "Device:R_US") (at 194.31 96.52 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 169f24b8-a823-412b-bfe1-d86a628ff2c9)
-    (property "Reference" "R30" (at 194.31 90.17 90)
+    (property "Reference" "R49" (at 194.31 90.17 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 194.31 92.71 90)
@@ -1576,9 +1534,6 @@
     (pin "2" (uuid b449f24e-ec04-4db1-8c44-a418805bbed1))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R30") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R49") (unit 1)
         )
@@ -1589,7 +1544,7 @@
   (symbol (lib_id "Device:LED") (at 48.26 139.7 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 196d7df9-a0c7-4aca-8727-e809f2dc3a78)
-    (property "Reference" "D44" (at 46.6725 133.35 0)
+    (property "Reference" "D4" (at 46.6725 133.35 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 46.6725 135.89 0)
@@ -1605,9 +1560,6 @@
     (pin "2" (uuid 962998b4-619f-4187-adc2-4aa58e99d44e))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D44") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D4") (unit 1)
         )
@@ -1618,7 +1570,7 @@
   (symbol (lib_id "Device:R_US") (at 196.85 52.07 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1bf6ee2f-056c-476a-9ffe-010c89ca95e1)
-    (property "Reference" "R28" (at 196.85 45.72 90)
+    (property "Reference" "R51" (at 196.85 45.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 196.85 48.26 90)
@@ -1634,9 +1586,6 @@
     (pin "2" (uuid 9d92123c-e05a-457b-b310-6e2aecb095a8))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R28") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R51") (unit 1)
         )
@@ -1647,7 +1596,7 @@
   (symbol (lib_id "power:+5VP") (at 104.14 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1c07f373-1911-4d88-af11-4f2f46d077ec)
-    (property "Reference" "#PWR054" (at 100.33 96.52 0)
+    (property "Reference" "#PWR053" (at 100.33 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 107.95 96.52 90)
@@ -1662,9 +1611,6 @@
     (pin "1" (uuid 8c42dff0-3934-45f3-b3fd-33aee6cce833))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR054") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR053") (unit 1)
         )
@@ -1675,7 +1621,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 137.16 124.46 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1dc62eb3-57b2-442a-aee2-1fcadc2b6074)
-    (property "Reference" "SW13" (at 137.16 116.84 0)
+    (property "Reference" "SW10" (at 137.16 116.84 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 137.16 119.38 0)
@@ -1692,12 +1638,6 @@
     (pin "3" (uuid c70cd708-60d6-49fa-8e1f-954ca6b27478))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW13") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW11") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW10") (unit 1)
         )
@@ -1708,7 +1648,7 @@
   (symbol (lib_id "Diode:1N4148") (at 142.24 115.57 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 1dddc834-14e1-4a67-b3ea-016b0c7173f9)
-    (property "Reference" "D26" (at 140.97 107.315 0)
+    (property "Reference" "D32" (at 140.97 107.315 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 143.51 107.315 0)
@@ -1730,9 +1670,6 @@
     (pin "2" (uuid f675c221-55d5-40ae-93fc-216d713c1299))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D26") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D32") (unit 1)
         )
@@ -1743,7 +1680,7 @@
   (symbol (lib_id "power:+5VP") (at 62.23 182.88 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 1de54dfb-ad6f-46b0-9b66-00dae2eb0ee8)
-    (property "Reference" "#PWR072" (at 58.42 182.88 0)
+    (property "Reference" "#PWR048" (at 58.42 182.88 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 66.04 182.88 90)
@@ -1758,9 +1695,6 @@
     (pin "1" (uuid 3990dfea-1b44-43af-b516-1af60b199245))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR072") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR048") (unit 1)
         )
@@ -1771,7 +1705,7 @@
   (symbol (lib_id "Device:R_US") (at 133.35 172.72 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 1e49ff8e-8cd1-4a7c-9723-9058726ea028)
-    (property "Reference" "R2" (at 135.89 172.72 90)
+    (property "Reference" "R40" (at 135.89 172.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 138.43 172.72 90)
@@ -1787,12 +1721,6 @@
     (pin "2" (uuid 8984c863-38be-482f-a7f2-27dd3427990b))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R47") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R40") (unit 1)
         )
@@ -1803,7 +1731,7 @@
   (symbol (lib_id "Device:R_US") (at 177.8 85.09 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 1eee01bc-6bd1-46a1-9ffe-79e18708b231)
-    (property "Reference" "R2" (at 180.34 85.09 90)
+    (property "Reference" "R45" (at 180.34 85.09 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 182.88 85.09 90)
@@ -1819,12 +1747,6 @@
     (pin "2" (uuid 94121ee5-cb28-43df-a6ac-ef68a16ab663))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R29") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R45") (unit 1)
         )
@@ -1835,7 +1757,7 @@
   (symbol (lib_id "Device:R_US") (at 53.34 52.07 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 246eab7b-4e04-40a7-b411-dd11aa312b1d)
-    (property "Reference" "R22" (at 53.34 45.72 90)
+    (property "Reference" "R25" (at 53.34 45.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 53.34 48.26 90)
@@ -1851,9 +1773,6 @@
     (pin "2" (uuid 43e73bf4-00a7-4e84-925f-c51b561fa493))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R22") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R25") (unit 1)
         )
@@ -1864,7 +1783,7 @@
   (symbol (lib_id "Device:R_US") (at 180.34 172.72 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 2d129a9e-9c39-4ac3-864f-b27d53778232)
-    (property "Reference" "R2" (at 182.88 172.72 90)
+    (property "Reference" "R48" (at 182.88 172.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 185.42 172.72 90)
@@ -1880,12 +1799,6 @@
     (pin "2" (uuid 05cfb584-6c96-4890-8c94-b9baee3b155d))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R45") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R48") (unit 1)
         )
@@ -1896,7 +1809,7 @@
   (symbol (lib_id "power:+5VP") (at 153.67 184.15 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 2f6afca3-3875-425f-8be7-0ea22d2c449d)
-    (property "Reference" "#PWR068" (at 149.86 184.15 0)
+    (property "Reference" "#PWR064" (at 149.86 184.15 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 157.48 184.15 90)
@@ -1911,9 +1824,6 @@
     (pin "1" (uuid a73162ce-91d8-42cf-8705-d9fcbe9def1a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR068") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR064") (unit 1)
         )
@@ -1924,7 +1834,7 @@
   (symbol (lib_id "Diode:1N4148") (at 144.78 30.48 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 32fa1461-3e5f-4059-9d16-555005a070ab)
-    (property "Reference" "D34" (at 143.51 22.225 0)
+    (property "Reference" "D35" (at 143.51 22.225 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 146.05 22.225 0)
@@ -1946,9 +1856,6 @@
     (pin "2" (uuid 299eba36-1f29-40fb-ae41-f0d0c300ff8b))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D34") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D35") (unit 1)
         )
@@ -1959,7 +1866,7 @@
   (symbol (lib_id "Device:LED") (at 189.23 184.15 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 33057412-c4ff-44fe-bb25-458a564479c3)
-    (property "Reference" "D48" (at 187.6425 177.8 0)
+    (property "Reference" "D45" (at 187.6425 177.8 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 187.6425 180.34 0)
@@ -1975,9 +1882,6 @@
     (pin "2" (uuid 9ec3872a-be65-4164-ad57-4886bdd594c8))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D48") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D45") (unit 1)
         )
@@ -1988,7 +1892,7 @@
   (symbol (lib_id "Diode:1N4148") (at 190.5 162.56 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 33cf51c3-81aa-4cc4-8697-ee046c4a5b46)
-    (property "Reference" "D23" (at 189.23 154.305 0)
+    (property "Reference" "D46" (at 189.23 154.305 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 191.77 154.305 0)
@@ -2010,9 +1914,6 @@
     (pin "2" (uuid 7a8f3acd-0fdb-4b66-9c8c-c4ac4aa58240))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D23") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D46") (unit 1)
         )
@@ -2023,7 +1924,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 86.36 49.53 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 35f14995-e31f-4ba9-9f67-62cb092079f0)
-    (property "Reference" "Q3" (at 86.36 55.88 90)
+    (property "Reference" "Q8" (at 86.36 55.88 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 86.36 58.42 90)
@@ -2040,9 +1941,6 @@
     (pin "3" (uuid 4c84c6a1-2797-470a-b032-8ec9878ac432))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q3") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q8") (unit 1)
         )
@@ -2069,9 +1967,6 @@
     (pin "2" (uuid 1b308a23-c3e5-4a4f-a008-2fcf39409b71))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R42") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R42") (unit 1)
         )
@@ -2082,7 +1977,7 @@
   (symbol (lib_id "Diode:1N4148") (at 49.53 115.57 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 3aeb8798-ff78-43f1-ba54-bf035c7a5529)
-    (property "Reference" "D24" (at 48.26 107.315 0)
+    (property "Reference" "D6" (at 48.26 107.315 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 50.8 107.315 0)
@@ -2104,9 +1999,6 @@
     (pin "2" (uuid 8def3450-18f5-4927-9f84-81db3e8fba1a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D24") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D6") (unit 1)
         )
@@ -2117,7 +2009,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 180.34 181.61 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3af8a41f-a063-4109-b04d-ac1ddf665ae7)
-    (property "Reference" "Q14" (at 180.34 187.96 90)
+    (property "Reference" "Q17" (at 180.34 187.96 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 180.34 190.5 90)
@@ -2134,9 +2026,6 @@
     (pin "3" (uuid 99e16cf4-2fd7-4ad5-a78c-5292d219cea7))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q14") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q17") (unit 1)
         )
@@ -2147,7 +2036,7 @@
   (symbol (lib_id "power:+5VP") (at 151.13 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3c8a7a96-c5a8-48a5-88be-2bdf0255d552)
-    (property "Reference" "#PWR052" (at 147.32 96.52 0)
+    (property "Reference" "#PWR061" (at 147.32 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 154.94 96.52 90)
@@ -2162,9 +2051,6 @@
     (pin "1" (uuid 3d6b6df1-db08-4aae-8844-8927622d509b))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR052") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR061") (unit 1)
         )
@@ -2175,7 +2061,7 @@
   (symbol (lib_id "Diode:1N4148") (at 101.6 34.29 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3c9c8cab-3c23-4bf4-b0dd-60a0e6ca25a5)
-    (property "Reference" "D3" (at 101.6 27.94 0)
+    (property "Reference" "D26" (at 101.6 27.94 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 101.6 30.48 0)
@@ -2197,9 +2083,6 @@
     (pin "2" (uuid 5703d913-46ab-4336-b207-0d2dc49d5ff2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D3") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D26") (unit 1)
         )
@@ -2210,7 +2093,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 45.72 36.83 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3e518bed-82d5-43af-b51c-8c6621e8a110)
-    (property "Reference" "SW1" (at 45.72 29.21 0)
+    (property "Reference" "SW3" (at 45.72 29.21 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 45.72 31.75 0)
@@ -2227,12 +2110,6 @@
     (pin "3" (uuid f52f5ffd-5f89-4e69-9425-e1e27309d0d3))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW1") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW1") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW3") (unit 1)
         )
@@ -2259,9 +2136,6 @@
     (pin "2" (uuid b3a1982d-5cba-4afb-ac8c-c7530fcb459c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D40") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D40") (unit 1)
         )
@@ -2272,7 +2146,7 @@
   (symbol (lib_id "power:GNDPWR") (at 82.55 184.15 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3e7e5732-ff26-4ad8-b979-7ea038798c05)
-    (property "Reference" "#PWR069" (at 77.47 184.15 0)
+    (property "Reference" "#PWR052" (at 77.47 184.15 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 78.74 184.023 90)
@@ -2287,9 +2161,6 @@
     (pin "1" (uuid 5411ae0d-c0f4-4341-aa89-af7c66d696c4))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR069") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR052") (unit 1)
         )
@@ -2300,7 +2171,7 @@
   (symbol (lib_id "power:+5VP") (at 105.41 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 3f2f7d4e-c193-454d-b867-952a1315c2ab)
-    (property "Reference" "#PWR060" (at 101.6 139.7 0)
+    (property "Reference" "#PWR054" (at 101.6 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 109.22 139.7 90)
@@ -2315,9 +2186,6 @@
     (pin "1" (uuid 888a9fc4-4fce-47e1-8d96-da69a22cc399))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR060") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR054") (unit 1)
         )
@@ -2328,7 +2196,7 @@
   (symbol (lib_id "Diode:1N4148") (at 147.32 121.92 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 3f3530bf-77d1-4943-a316-af6a2adc7881)
-    (property "Reference" "D12" (at 148.59 115.57 0)
+    (property "Reference" "D37" (at 148.59 115.57 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 147.32 118.11 0)
@@ -2350,9 +2218,6 @@
     (pin "2" (uuid a26ec4e7-8382-4fda-b5f2-39982ce434d6))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D12") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D37") (unit 1)
         )
@@ -2363,7 +2228,7 @@
   (symbol (lib_id "power:GNDPWR") (at 80.01 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 416f7feb-0656-452e-8f81-b8658377ea83)
-    (property "Reference" "#PWR059" (at 74.93 139.7 0)
+    (property "Reference" "#PWR050" (at 74.93 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 76.2 139.573 90)
@@ -2378,9 +2243,6 @@
     (pin "1" (uuid b2ee888f-ea1f-4e87-8ed3-c2cb72ee3194))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR059") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR050") (unit 1)
         )
@@ -2391,7 +2253,7 @@
   (symbol (lib_id "power:GNDPWR") (at 175.26 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 41870674-9ce9-4732-8843-04a3ce9eb392)
-    (property "Reference" "#PWR047" (at 170.18 52.07 0)
+    (property "Reference" "#PWR067" (at 170.18 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 171.45 51.943 90)
@@ -2406,9 +2268,6 @@
     (pin "1" (uuid ba07b683-6818-4655-9a63-5425741bfba5))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR047") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR067") (unit 1)
         )
@@ -2419,7 +2278,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 91.44 36.83 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 421f0063-826a-414d-a147-67c16a4afb0e)
-    (property "Reference" "SW2" (at 91.44 29.21 0)
+    (property "Reference" "SW7" (at 91.44 29.21 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 91.44 31.75 0)
@@ -2436,12 +2295,6 @@
     (pin "3" (uuid 19e50581-e351-493a-840d-5f1ebae4133e))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW5") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW7") (unit 1)
         )
@@ -2452,7 +2305,7 @@
   (symbol (lib_id "Diode:1N4148") (at 194.31 121.92 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 4435323a-e293-42ef-8096-4ed1c544543f)
-    (property "Reference" "D13" (at 194.31 115.57 0)
+    (property "Reference" "D49" (at 194.31 115.57 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 194.31 118.11 0)
@@ -2474,9 +2327,6 @@
     (pin "2" (uuid 4c21d89a-a317-40b3-97e8-7c9a4886391a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D13") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D49") (unit 1)
         )
@@ -2487,7 +2337,7 @@
   (symbol (lib_id "Device:R_US") (at 41.91 171.45 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 465264f2-c3a6-4579-b929-9ab826d1180c)
-    (property "Reference" "R2" (at 44.45 171.45 90)
+    (property "Reference" "R24" (at 44.45 171.45 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 46.99 171.45 90)
@@ -2503,12 +2353,6 @@
     (pin "2" (uuid 4f9f9ff0-2b5d-435e-99c2-6821a06b9d0c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R51") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R24") (unit 1)
         )
@@ -2519,7 +2363,7 @@
   (symbol (lib_id "power:+5VP") (at 59.69 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 46a578c9-7f8a-47af-bde5-4f7e8e24bb37)
-    (property "Reference" "#PWR058" (at 55.88 139.7 0)
+    (property "Reference" "#PWR047" (at 55.88 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 63.5 139.7 90)
@@ -2534,9 +2378,6 @@
     (pin "1" (uuid d3621d08-249c-4bf7-93af-b80483469148))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR058") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR047") (unit 1)
         )
@@ -2547,7 +2388,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 39.37 137.16 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 46c162ad-d17e-444b-90d8-3cf5305034e2)
-    (property "Reference" "Q10" (at 39.37 143.51 90)
+    (property "Reference" "Q4" (at 39.37 143.51 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 39.37 146.05 90)
@@ -2564,9 +2405,6 @@
     (pin "3" (uuid 5105e617-49ba-4fcb-840b-ea0212c1547d))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q10") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q4") (unit 1)
         )
@@ -2577,7 +2415,7 @@
   (symbol (lib_id "power:GNDPWR") (at 127 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 4b69f1b9-e446-42d6-99ab-63ca0e56d843)
-    (property "Reference" "#PWR061" (at 121.92 139.7 0)
+    (property "Reference" "#PWR058" (at 121.92 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 123.19 139.573 90)
@@ -2592,9 +2430,6 @@
     (pin "1" (uuid 929f2cd4-3fd0-4f12-b303-82358bc3e7c2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR061") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR058") (unit 1)
         )
@@ -2605,7 +2440,7 @@
   (symbol (lib_id "Device:R_US") (at 149.86 52.07 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 4f8d9aaa-fc0d-4677-8124-db8234b7926d)
-    (property "Reference" "R26" (at 149.86 45.72 90)
+    (property "Reference" "R43" (at 149.86 45.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 149.86 48.26 90)
@@ -2621,9 +2456,6 @@
     (pin "2" (uuid 2cc0b1d2-cb22-497c-aafd-22dc020e1ac5))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R26") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R43") (unit 1)
         )
@@ -2634,7 +2466,7 @@
   (symbol (lib_id "Device:LED") (at 96.52 184.15 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 5109fd19-6b04-4847-87ec-1e6be2c2aa91)
-    (property "Reference" "D50" (at 94.9325 177.8 0)
+    (property "Reference" "D21" (at 94.9325 177.8 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 94.9325 180.34 0)
@@ -2650,9 +2482,6 @@
     (pin "2" (uuid c9251cdc-7199-4682-94be-9c9931704de8))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D50") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D21") (unit 1)
         )
@@ -2663,7 +2492,7 @@
   (symbol (lib_id "Device:R_US") (at 179.07 128.27 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 51f99fc8-d73d-4515-b809-f3d3941da033)
-    (property "Reference" "R2" (at 181.61 128.27 90)
+    (property "Reference" "R46" (at 181.61 128.27 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 184.15 128.27 90)
@@ -2679,12 +2508,6 @@
     (pin "2" (uuid 4762573a-be49-4ac6-befa-9bd63d0f1c5c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R43") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R46") (unit 1)
         )
@@ -2695,7 +2518,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 38.1 93.98 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 521f3cc4-1998-4d26-ab15-d9feb405ac1c)
-    (property "Reference" "Q9" (at 38.1 100.33 90)
+    (property "Reference" "Q3" (at 38.1 100.33 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 38.1 102.87 90)
@@ -2712,9 +2535,6 @@
     (pin "3" (uuid 827ac6ec-ef91-45d5-aacf-80366098d2fe))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q9") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q3") (unit 1)
         )
@@ -2725,7 +2545,7 @@
   (symbol (lib_id "Device:R_US") (at 39.37 128.27 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 57699e3a-fb95-4eef-a38a-ff0861c00dcf)
-    (property "Reference" "R2" (at 41.91 128.27 90)
+    (property "Reference" "R23" (at 41.91 128.27 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 44.45 128.27 90)
@@ -2741,12 +2561,6 @@
     (pin "2" (uuid 17f50414-bdb3-409f-94aa-ea004fe0233d))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R37") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R23") (unit 1)
         )
@@ -2757,7 +2571,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 88.9 81.28 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 5798774a-a476-4a10-9a9b-b48744bbc418)
-    (property "Reference" "SW6" (at 88.9 73.66 0)
+    (property "Reference" "SW5" (at 88.9 73.66 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 88.9 76.2 0)
@@ -2774,12 +2588,6 @@
     (pin "3" (uuid b54a2741-70f1-4c34-baa9-7e199f547b12))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW6") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW6") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW5") (unit 1)
         )
@@ -2790,7 +2598,7 @@
   (symbol (lib_id "Diode:1N4148") (at 193.04 78.74 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 599e56e3-6100-4b3f-99c7-203773d979cf)
-    (property "Reference" "D9" (at 193.04 72.39 0)
+    (property "Reference" "D48" (at 193.04 72.39 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 193.04 74.93 0)
@@ -2812,9 +2620,6 @@
     (pin "2" (uuid 379fbf2d-554b-4581-bc47-0293300f0a36))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D9") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D48") (unit 1)
         )
@@ -2825,7 +2630,7 @@
   (symbol (lib_id "Device:R_US") (at 101.6 139.7 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 61e24ec0-5e6c-4e20-a0c3-8aa3ccacba20)
-    (property "Reference" "R40" (at 101.6 133.35 90)
+    (property "Reference" "R34" (at 101.6 133.35 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 101.6 135.89 90)
@@ -2841,9 +2646,6 @@
     (pin "2" (uuid 41a53161-1263-4364-8b9e-96452a22b4f2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R40") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R34") (unit 1)
         )
@@ -2854,7 +2656,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 90.17 124.46 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 63eca2c4-4163-4e3b-acbd-8d1727768bc6)
-    (property "Reference" "SW11" (at 90.17 116.84 0)
+    (property "Reference" "SW6" (at 90.17 116.84 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 90.17 119.38 0)
@@ -2871,12 +2673,6 @@
     (pin "3" (uuid 1ac29987-59c2-4677-ab19-555c5e43d7e8))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW11") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW7") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW6") (unit 1)
         )
@@ -2887,7 +2683,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 138.43 36.83 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 65938e6e-7735-45b1-87ee-3aa2fd7c96ad)
-    (property "Reference" "SW3" (at 138.43 29.21 0)
+    (property "Reference" "SW11" (at 138.43 29.21 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 138.43 31.75 0)
@@ -2904,12 +2700,6 @@
     (pin "3" (uuid 00719903-4daa-491d-b782-3242c0bf0f31))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW3") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW9") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW11") (unit 1)
         )
@@ -2920,7 +2710,7 @@
   (symbol (lib_id "power:+5VP") (at 153.67 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 65e0bdb3-d005-4382-bb8f-e286db5c3121)
-    (property "Reference" "#PWR046" (at 149.86 52.07 0)
+    (property "Reference" "#PWR063" (at 149.86 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 157.48 52.07 90)
@@ -2935,9 +2725,6 @@
     (pin "1" (uuid 1f39ef12-a79d-484b-ab04-10b0da9f0fee))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR046") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR063") (unit 1)
         )
@@ -2948,7 +2735,7 @@
   (symbol (lib_id "Device:R_US") (at 102.87 52.07 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 668bec87-51e4-4024-a950-433b6148b7fc)
-    (property "Reference" "R24" (at 102.87 45.72 90)
+    (property "Reference" "R35" (at 102.87 45.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 102.87 48.26 90)
@@ -2964,9 +2751,6 @@
     (pin "2" (uuid b1525d58-d0d8-4abe-9ccf-cc34dd836c3b))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R24") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R35") (unit 1)
         )
@@ -2977,7 +2761,7 @@
   (symbol (lib_id "Diode:1N4148") (at 100.33 121.92 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 66d15294-053f-4aa4-a2bf-0015c87f3c7a)
-    (property "Reference" "D11" (at 100.33 115.57 0)
+    (property "Reference" "D25" (at 100.33 115.57 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 100.33 118.11 0)
@@ -2999,9 +2783,6 @@
     (pin "2" (uuid de4ca424-b6f4-40cd-aeb1-c6ad51e073a6))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D11") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D25") (unit 1)
         )
@@ -3012,7 +2793,7 @@
   (symbol (lib_id "Device:LED") (at 93.98 139.7 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 6a2c1d6c-ee20-40a6-9f73-ef7b48287934)
-    (property "Reference" "D45" (at 92.3925 133.35 0)
+    (property "Reference" "D15" (at 92.3925 133.35 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 92.3925 135.89 0)
@@ -3028,9 +2809,6 @@
     (pin "2" (uuid 6df30be0-4054-4ab7-8db4-cfc8f8b52be6))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D45") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D15") (unit 1)
         )
@@ -3041,7 +2819,7 @@
   (symbol (lib_id "power:+5VP") (at 199.39 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 6c9e4df8-8255-4503-9b0d-84128c995b6c)
-    (property "Reference" "#PWR064" (at 195.58 139.7 0)
+    (property "Reference" "#PWR070" (at 195.58 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 203.2 139.7 90)
@@ -3056,9 +2834,6 @@
     (pin "1" (uuid 473f47a3-be63-4439-b420-9bf34f7c9749))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR064") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR070") (unit 1)
         )
@@ -3069,7 +2844,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 132.08 137.16 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 70056b04-0f71-449a-90ba-103f4e734a8e)
-    (property "Reference" "Q12" (at 132.08 143.51 90)
+    (property "Reference" "Q11" (at 132.08 143.51 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 132.08 146.05 90)
@@ -3086,9 +2861,6 @@
     (pin "3" (uuid c834260e-abe3-49c5-b374-98c40c2b33a8))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q12") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q11") (unit 1)
         )
@@ -3099,7 +2871,7 @@
   (symbol (lib_id "power:GNDPWR") (at 128.27 184.15 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 724520f5-80ae-42ac-ac30-0f7a4dd69128)
-    (property "Reference" "#PWR067" (at 123.19 184.15 0)
+    (property "Reference" "#PWR060" (at 123.19 184.15 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 124.46 184.023 90)
@@ -3114,9 +2886,6 @@
     (pin "1" (uuid 2e73b8bd-d304-4806-a3df-c31a54c472d9))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR067") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR060") (unit 1)
         )
@@ -3127,7 +2896,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 179.07 137.16 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 730b595e-4f4a-43db-8fa9-12176737c4c6)
-    (property "Reference" "Q13" (at 179.07 143.51 90)
+    (property "Reference" "Q15" (at 179.07 143.51 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 179.07 146.05 90)
@@ -3144,9 +2913,6 @@
     (pin "3" (uuid 3bf71c5a-aaf1-4afe-9f6e-8db41ddd893a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q13") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q15") (unit 1)
         )
@@ -3157,7 +2923,7 @@
   (symbol (lib_id "power:GNDPWR") (at 78.74 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 7604b4aa-86af-448a-a913-991a699a249e)
-    (property "Reference" "#PWR053" (at 73.66 96.52 0)
+    (property "Reference" "#PWR049" (at 73.66 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 74.93 96.393 90)
@@ -3172,9 +2938,6 @@
     (pin "1" (uuid 2a75091c-9c08-42a2-9d18-d576923086de))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR053") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR049") (unit 1)
         )
@@ -3185,7 +2948,7 @@
   (symbol (lib_id "Device:LED") (at 50.8 182.88 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 77fbf4d3-9667-4a69-b2a5-c48663ee8adc)
-    (property "Reference" "D51" (at 49.2125 176.53 0)
+    (property "Reference" "D7" (at 49.2125 176.53 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 49.2125 179.07 0)
@@ -3201,9 +2964,6 @@
     (pin "2" (uuid 76ecfe77-dfbc-4f67-aba9-2a72278d4e8b))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D51") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D7") (unit 1)
         )
@@ -3214,7 +2974,7 @@
   (symbol (lib_id "power:+5VP") (at 106.68 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 7a3226ec-ed0f-4555-b341-26fa3b8950c1)
-    (property "Reference" "#PWR044" (at 102.87 52.07 0)
+    (property "Reference" "#PWR055" (at 102.87 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 110.49 52.07 90)
@@ -3229,9 +2989,6 @@
     (pin "1" (uuid 05bdd898-6052-4fd2-97bf-1ef25a73d258))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR044") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR055") (unit 1)
         )
@@ -3242,7 +2999,7 @@
   (symbol (lib_id "Diode:1N4148") (at 97.79 30.48 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 7a6a9eb6-10a5-49bb-9d68-b8cad971b407)
-    (property "Reference" "D33" (at 96.52 22.225 0)
+    (property "Reference" "D22" (at 96.52 22.225 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 99.06 22.225 0)
@@ -3264,9 +3021,6 @@
     (pin "2" (uuid 49309f51-53f3-41e9-b53e-fb9d164889b6))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D33") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D22") (unit 1)
         )
@@ -3277,7 +3031,7 @@
   (symbol (lib_id "power:+5VP") (at 200.66 184.15 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 7ffc653e-6583-4bdd-9eb7-dd6441e35123)
-    (property "Reference" "#PWR066" (at 196.85 184.15 0)
+    (property "Reference" "#PWR072" (at 196.85 184.15 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 204.47 184.15 90)
@@ -3292,9 +3046,6 @@
     (pin "1" (uuid 6decccf4-42e9-4edd-976e-99ca49945914))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR066") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR072") (unit 1)
         )
@@ -3305,7 +3056,7 @@
   (symbol (lib_id "Device:LED") (at 189.23 52.07 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 82594058-c939-4f98-8952-d22b1c1a5b5b)
-    (property "Reference" "D39" (at 187.6425 45.72 0)
+    (property "Reference" "D42" (at 187.6425 45.72 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 187.6425 48.26 0)
@@ -3321,9 +3072,6 @@
     (pin "2" (uuid 5abc5057-da68-4647-8479-152767461cc1))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D39") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D42") (unit 1)
         )
@@ -3334,7 +3082,7 @@
   (symbol (lib_id "Device:LED") (at 95.25 52.07 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 83278ce2-aed3-4273-99ce-1c184fcbc0af)
-    (property "Reference" "D37" (at 93.6625 45.72 0)
+    (property "Reference" "D16" (at 93.6625 45.72 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 93.6625 48.26 0)
@@ -3350,9 +3098,6 @@
     (pin "2" (uuid 8954a53e-8d7d-49b5-bd78-9a182d2cf27e))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D37") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D16") (unit 1)
         )
@@ -3378,9 +3123,6 @@
     (pin "1" (uuid 50bcb01c-75fe-482f-8428-c1276340ec7f))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR041") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR041") (unit 1)
         )
@@ -3391,7 +3133,7 @@
   (symbol (lib_id "Device:R_US") (at 180.34 40.64 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 84fd0302-cdfa-40cf-8970-cc9dfbc02b1f)
-    (property "Reference" "R2" (at 182.88 40.64 90)
+    (property "Reference" "R47" (at 182.88 40.64 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 185.42 40.64 90)
@@ -3407,12 +3149,6 @@
     (pin "2" (uuid 516639e0-5cf5-4059-91ac-41dac88f58b2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R27") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R47") (unit 1)
         )
@@ -3423,7 +3159,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 85.09 137.16 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 8820baec-35aa-4463-b156-afc527c2568b)
-    (property "Reference" "Q11" (at 85.09 143.51 90)
+    (property "Reference" "Q7" (at 85.09 143.51 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 85.09 146.05 90)
@@ -3440,9 +3176,6 @@
     (pin "3" (uuid 8be1ef48-4d54-438d-b65d-65e14aafdb99))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q11") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q7") (unit 1)
         )
@@ -3453,7 +3186,7 @@
   (symbol (lib_id "Device:R_US") (at 132.08 128.27 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 89f697a4-346d-42bc-9c2c-a8d6d06b7727)
-    (property "Reference" "R2" (at 134.62 128.27 90)
+    (property "Reference" "R38" (at 134.62 128.27 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 137.16 128.27 90)
@@ -3469,12 +3202,6 @@
     (pin "2" (uuid 9e379b54-79fe-47db-a647-1b00bdcbf472))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R41") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R38") (unit 1)
         )
@@ -3485,7 +3212,7 @@
   (symbol (lib_id "Device:R_US") (at 36.83 40.64 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 8a463564-0135-4a8f-8c41-b592b0f03f40)
-    (property "Reference" "R2" (at 39.37 40.64 90)
+    (property "Reference" "R21" (at 39.37 40.64 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 41.91 40.64 90)
@@ -3501,12 +3228,6 @@
     (pin "2" (uuid 4baf1936-e276-4098-8a11-37db46a90fba))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R21") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R21") (unit 1)
         )
@@ -3517,7 +3238,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 182.88 81.28 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 8ca88cf2-8f5b-4acf-a164-0ff250c533f6)
-    (property "Reference" "SW8" (at 182.88 73.66 0)
+    (property "Reference" "SW13" (at 182.88 73.66 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 182.88 76.2 0)
@@ -3534,12 +3255,6 @@
     (pin "3" (uuid 1438e7f9-84c0-41fc-8cd3-698f8d8d11b2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW8") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW14") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW13") (unit 1)
         )
@@ -3550,7 +3265,7 @@
   (symbol (lib_id "power:GNDPWR") (at 173.99 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 8ccaaf1f-f53a-4053-8368-0ae4d4e5beac)
-    (property "Reference" "#PWR063" (at 168.91 139.7 0)
+    (property "Reference" "#PWR066" (at 168.91 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 170.18 139.573 90)
@@ -3565,9 +3280,6 @@
     (pin "1" (uuid 21aebbc6-7412-464b-87d4-c5e4d89a321f))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR063") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR066") (unit 1)
         )
@@ -3578,7 +3290,7 @@
   (symbol (lib_id "Device:R_US") (at 85.09 128.27 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 8de770ce-b592-4b14-bf61-9602275d0bf6)
-    (property "Reference" "R2" (at 87.63 128.27 90)
+    (property "Reference" "R30" (at 87.63 128.27 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 90.17 128.27 90)
@@ -3594,12 +3306,6 @@
     (pin "2" (uuid 02044a86-49ef-4bd4-9075-36d86b64804c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R39") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R30") (unit 1)
         )
@@ -3610,7 +3316,7 @@
   (symbol (lib_id "Diode:1N4148") (at 54.61 121.92 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 8ef84771-070e-4b43-af52-bb961e3787ed)
-    (property "Reference" "D10" (at 54.61 115.57 0)
+    (property "Reference" "D11" (at 54.61 115.57 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 54.61 118.11 0)
@@ -3632,9 +3338,6 @@
     (pin "2" (uuid 5cd4d9ca-5a63-4caf-b9ea-e16c595ddabe))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D10") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D11") (unit 1)
         )
@@ -3645,7 +3348,7 @@
   (symbol (lib_id "power:GNDPWR") (at 175.26 184.15 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 8ef90cc4-b33e-4364-9c58-46beabcfd24f)
-    (property "Reference" "#PWR065" (at 170.18 184.15 0)
+    (property "Reference" "#PWR068" (at 170.18 184.15 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 171.45 184.023 90)
@@ -3660,9 +3363,6 @@
     (pin "1" (uuid ae43daec-333a-4130-9c90-3274243cb187))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR065") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR068") (unit 1)
         )
@@ -3673,7 +3373,7 @@
   (symbol (lib_id "Device:R_US") (at 38.1 85.09 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 9044547b-ba4b-401b-b729-bf8b13a269a9)
-    (property "Reference" "R2" (at 40.64 85.09 90)
+    (property "Reference" "R22" (at 40.64 85.09 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 43.18 85.09 90)
@@ -3689,12 +3389,6 @@
     (pin "2" (uuid 51c55286-9b44-40a3-b169-30f203498635))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R35") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R22") (unit 1)
         )
@@ -3705,7 +3399,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 87.63 181.61 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 913e58db-4ab1-47b0-aaa4-a7a4865e25d0)
-    (property "Reference" "Q16" (at 87.63 187.96 90)
+    (property "Reference" "Q9" (at 87.63 187.96 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 87.63 190.5 90)
@@ -3722,9 +3416,6 @@
     (pin "3" (uuid 79488225-8934-4c65-8663-1938509be750))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q16") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q9") (unit 1)
         )
@@ -3735,7 +3426,7 @@
   (symbol (lib_id "Device:R_US") (at 147.32 96.52 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 947b5baa-04b2-4d1a-aa69-c41c89f173b3)
-    (property "Reference" "R32" (at 147.32 90.17 90)
+    (property "Reference" "R41" (at 147.32 90.17 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 147.32 92.71 90)
@@ -3751,9 +3442,6 @@
     (pin "2" (uuid 73e9ca3f-19fa-4926-a1e0-c8f12958d4ef))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R32") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R41") (unit 1)
         )
@@ -3764,7 +3452,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 180.34 49.53 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 9a5bd293-fba5-4199-b8eb-6117d786ff49)
-    (property "Reference" "Q5" (at 180.34 55.88 90)
+    (property "Reference" "Q16" (at 180.34 55.88 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 180.34 58.42 90)
@@ -3781,9 +3469,6 @@
     (pin "3" (uuid a63c57ae-07c1-4fea-af34-3920d32ab3d0))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q5") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q16") (unit 1)
         )
@@ -3794,7 +3479,7 @@
   (symbol (lib_id "power:GNDPWR") (at 34.29 139.7 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 9a765f85-d6ed-48fb-8e52-6af6435fa88a)
-    (property "Reference" "#PWR057" (at 29.21 139.7 0)
+    (property "Reference" "#PWR043" (at 29.21 139.7 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 30.48 139.573 90)
@@ -3809,9 +3494,6 @@
     (pin "1" (uuid 4556527c-2992-44f5-b759-eaabfc1d0319))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR057") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR043") (unit 1)
         )
@@ -3839,9 +3521,6 @@
     (pin "3" (uuid c8471d33-7dfd-4a45-828f-091c82c7398a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q2") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q2") (unit 1)
         )
@@ -3852,7 +3531,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 44.45 124.46 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 9c78acf9-46b3-4b55-a484-400cdad33df7)
-    (property "Reference" "SW9" (at 44.45 116.84 0)
+    (property "Reference" "SW2" (at 44.45 116.84 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 44.45 119.38 0)
@@ -3869,12 +3548,6 @@
     (pin "3" (uuid 7b874c3e-db9d-425c-8037-f6eddd34f978))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW9") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW3") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW2") (unit 1)
         )
@@ -3885,7 +3558,7 @@
   (symbol (lib_id "Diode:1N4148") (at 195.58 34.29 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid a8000da5-2918-4b29-abd4-d468b1694565)
-    (property "Reference" "D5" (at 195.58 27.94 0)
+    (property "Reference" "D50" (at 195.58 27.94 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 195.58 30.48 0)
@@ -3907,9 +3580,6 @@
     (pin "2" (uuid 871e6a63-1e25-4328-ab68-2bce7327bbd0))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D5") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D50") (unit 1)
         )
@@ -3920,7 +3590,7 @@
   (symbol (lib_id "Device:LED") (at 142.24 52.07 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid a904d632-fe20-4a87-9d6c-251aaa6f7dbf)
-    (property "Reference" "D38" (at 140.6525 45.72 0)
+    (property "Reference" "D30" (at 140.6525 45.72 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 140.6525 48.26 0)
@@ -3936,9 +3606,6 @@
     (pin "2" (uuid d998ab12-c116-4ea1-99f7-c01f9ed79e9a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D38") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D30") (unit 1)
         )
@@ -3949,7 +3616,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 133.35 49.53 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid a94aadc7-a113-4713-8e67-47975b3d08bd)
-    (property "Reference" "Q4" (at 133.35 55.88 90)
+    (property "Reference" "Q12" (at 133.35 55.88 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 133.35 58.42 90)
@@ -3966,9 +3633,6 @@
     (pin "3" (uuid 22e6e4fc-a55c-49a7-b60a-b3faf6dd629c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q4") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q12") (unit 1)
         )
@@ -3979,7 +3643,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 138.43 168.91 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid aa58c7be-d78c-4338-9a85-bae438ddbff2)
-    (property "Reference" "SW14" (at 138.43 161.29 0)
+    (property "Reference" "SW12" (at 138.43 161.29 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 138.43 163.83 0)
@@ -3996,12 +3660,6 @@
     (pin "3" (uuid bb25f59b-4018-4a81-b48a-98e582fec1cc))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW14") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW12") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW12") (unit 1)
         )
@@ -4012,7 +3670,7 @@
   (symbol (lib_id "Diode:1N4148") (at 52.705 161.29 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ab1332f7-299b-4915-a017-bc1dbe22bd17)
-    (property "Reference" "D20" (at 51.435 153.035 0)
+    (property "Reference" "D9" (at 51.435 153.035 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 53.975 153.035 0)
@@ -4034,9 +3692,6 @@
     (pin "2" (uuid 236ca743-9fdf-4c57-9fae-b847324936c2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D20") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D9") (unit 1)
         )
@@ -4062,9 +3717,6 @@
     (pin "1" (uuid 66eadfed-00c7-4a30-b71a-c492bbbf45d2))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR062") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR062") (unit 1)
         )
@@ -4075,7 +3727,7 @@
   (symbol (lib_id "Diode:1N4148") (at 95.25 74.93 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid b02f9e98-7acf-40ee-8a3e-63bcb9c93820)
-    (property "Reference" "D29" (at 93.98 66.675 0)
+    (property "Reference" "D17" (at 93.98 66.675 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 96.52 66.675 0)
@@ -4097,9 +3749,6 @@
     (pin "2" (uuid e96b5bd2-9622-4af2-b2ba-3837a117c15a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D29") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D17") (unit 1)
         )
@@ -4110,7 +3759,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 83.82 93.98 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b28e2457-8f14-4646-ac5b-d53438c63bdd)
-    (property "Reference" "Q8" (at 83.82 100.33 90)
+    (property "Reference" "Q6" (at 83.82 100.33 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 83.82 102.87 90)
@@ -4127,9 +3776,6 @@
     (pin "3" (uuid 4d055a3f-182b-4c8a-933e-34a7ae0723e0))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q8") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q6") (unit 1)
         )
@@ -4140,7 +3786,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 177.8 93.98 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b3def0b5-17f7-4890-8b3a-df352e100f54)
-    (property "Reference" "Q6" (at 177.8 100.33 90)
+    (property "Reference" "Q14" (at 177.8 100.33 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 177.8 102.87 90)
@@ -4157,9 +3803,6 @@
     (pin "3" (uuid 740968ae-cd78-44cd-946b-1a2c6da82830))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q6") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q14") (unit 1)
         )
@@ -4170,7 +3813,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 46.99 167.64 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b663b215-2c94-48c4-9f60-716bd1bfa377)
-    (property "Reference" "SW10" (at 46.99 160.02 0)
+    (property "Reference" "SW4" (at 46.99 160.02 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 46.99 162.56 0)
@@ -4187,12 +3830,6 @@
     (pin "3" (uuid 8f88fec2-713d-49c1-a04e-c6eb93cabf6c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW10") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW4") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW4") (unit 1)
         )
@@ -4203,7 +3840,7 @@
   (symbol (lib_id "power:+5VP") (at 200.66 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid b6c100da-ac01-4bf8-91ff-362e8488d579)
-    (property "Reference" "#PWR048" (at 196.85 52.07 0)
+    (property "Reference" "#PWR071" (at 196.85 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 204.47 52.07 90)
@@ -4218,9 +3855,6 @@
     (pin "1" (uuid 64a259f3-a7bb-495f-9d52-5db0f9364d21))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR048") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR071") (unit 1)
         )
@@ -4231,7 +3865,7 @@
   (symbol (lib_id "Device:R_US") (at 195.58 139.7 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid bb46b589-2a19-49c5-b87d-cf6a6aceedef)
-    (property "Reference" "R44" (at 195.58 133.35 90)
+    (property "Reference" "R50" (at 195.58 133.35 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 195.58 135.89 90)
@@ -4247,9 +3881,6 @@
     (pin "2" (uuid 158f8e5f-8016-4be9-871f-decf8c94cfad))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R44") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R50") (unit 1)
         )
@@ -4260,7 +3891,7 @@
   (symbol (lib_id "power:GNDPWR") (at 36.83 182.88 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid be0aa067-f77a-4bde-ab45-f000fb885edd)
-    (property "Reference" "#PWR071" (at 31.75 182.88 0)
+    (property "Reference" "#PWR044" (at 31.75 182.88 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 33.02 182.753 90)
@@ -4275,9 +3906,6 @@
     (pin "1" (uuid f2ef1ab1-7574-47cd-b160-5be66329d688))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR071") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR044") (unit 1)
         )
@@ -4288,7 +3916,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 185.42 36.83 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid c1dbdd33-9061-4ed1-9b8c-26e4a1a7c924)
-    (property "Reference" "SW4" (at 185.42 29.21 0)
+    (property "Reference" "SW15" (at 185.42 29.21 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 185.42 31.75 0)
@@ -4305,12 +3933,6 @@
     (pin "3" (uuid e52b3712-9c39-49f6-b334-7f2d1882a421))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW4") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW13") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW15") (unit 1)
         )
@@ -4321,7 +3943,7 @@
   (symbol (lib_id "power:+5VP") (at 57.15 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid c4e0dc35-5fca-4c68-82a5-145045d3c654)
-    (property "Reference" "#PWR042" (at 53.34 52.07 0)
+    (property "Reference" "#PWR045" (at 53.34 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 60.96 52.07 90)
@@ -4336,9 +3958,6 @@
     (pin "1" (uuid f36d8e56-45c9-405e-b92d-4c55f25330c9))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR042") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR045") (unit 1)
         )
@@ -4349,7 +3968,7 @@
   (symbol (lib_id "Device:R_US") (at 83.82 85.09 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c662e909-b9b5-4fa1-b850-8c2a25f28b87)
-    (property "Reference" "R2" (at 86.36 85.09 90)
+    (property "Reference" "R29" (at 86.36 85.09 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 88.9 85.09 90)
@@ -4365,12 +3984,6 @@
     (pin "2" (uuid 57d10aee-167d-446f-b31f-52b99756e18e))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R33") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R29") (unit 1)
         )
@@ -4381,7 +3994,7 @@
   (symbol (lib_id "Device:LED") (at 139.7 96.52 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid c8919752-f78f-443b-ab23-f6bb10d71a45)
-    (property "Reference" "D41" (at 138.1125 90.17 0)
+    (property "Reference" "D28" (at 138.1125 90.17 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 138.1125 92.71 0)
@@ -4397,9 +4010,6 @@
     (pin "2" (uuid 8c4aaa3a-7b83-4a35-8157-741760e9ead7))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D41") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D28") (unit 1)
         )
@@ -4410,7 +4020,7 @@
   (symbol (lib_id "Diode:1N4148") (at 195.58 166.37 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid cae0b18b-0531-44ed-bf9b-2b7565cac9b1)
-    (property "Reference" "D17" (at 195.58 160.02 0)
+    (property "Reference" "D51" (at 195.58 160.02 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 195.58 162.56 0)
@@ -4432,9 +4042,6 @@
     (pin "2" (uuid 64913de9-1519-48d6-a29b-972d8b9ccacf))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D17") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D51") (unit 1)
         )
@@ -4445,7 +4052,7 @@
   (symbol (lib_id "Device:R_US") (at 86.36 40.64 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid cbc860c0-5ca4-41fb-a1ba-539162f94160)
-    (property "Reference" "R2" (at 88.9 40.64 90)
+    (property "Reference" "R31" (at 88.9 40.64 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 91.44 40.64 90)
@@ -4461,12 +4068,6 @@
     (pin "2" (uuid 4ddb243e-dfbf-466a-8462-d0dbb12865d0))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R23") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R31") (unit 1)
         )
@@ -4477,7 +4078,7 @@
   (symbol (lib_id "Diode:1N4148") (at 142.24 74.93 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ce1f16c5-0c94-4089-af22-66eb3cdd9b3c)
-    (property "Reference" "D30" (at 140.97 66.675 0)
+    (property "Reference" "D31" (at 140.97 66.675 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 143.51 66.675 0)
@@ -4499,9 +4100,6 @@
     (pin "2" (uuid bb2faacb-6e9f-4aed-a80f-c412c1b8a665))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D30") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D31") (unit 1)
         )
@@ -4512,7 +4110,7 @@
   (symbol (lib_id "power:GNDPWR") (at 172.72 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid cfa035f6-3722-4de0-9864-6968e76b1528)
-    (property "Reference" "#PWR049" (at 167.64 96.52 0)
+    (property "Reference" "#PWR065" (at 167.64 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 168.91 96.393 90)
@@ -4527,9 +4125,6 @@
     (pin "1" (uuid bb42d947-2039-4963-bd13-9206077660cf))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR049") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR065") (unit 1)
         )
@@ -4540,7 +4135,7 @@
   (symbol (lib_id "Device:R_US") (at 130.81 85.09 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d03fa26b-8d8b-47cb-81a0-d28d8010b25c)
-    (property "Reference" "R2" (at 133.35 85.09 90)
+    (property "Reference" "R37" (at 133.35 85.09 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 135.89 85.09 90)
@@ -4556,12 +4151,6 @@
     (pin "2" (uuid cab38b2e-275d-4e67-8959-a80bfa754378))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R31") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R37") (unit 1)
         )
@@ -4572,7 +4161,7 @@
   (symbol (lib_id "Device:R_US") (at 100.33 96.52 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d2bd03ec-76e2-4374-8b31-e468ee0c47ff)
-    (property "Reference" "R34" (at 100.33 90.17 90)
+    (property "Reference" "R33" (at 100.33 90.17 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 100.33 92.71 90)
@@ -4588,9 +4177,6 @@
     (pin "2" (uuid 664f9e34-17c4-483c-b5b4-0caffd1a1719))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R34") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R33") (unit 1)
         )
@@ -4601,7 +4187,7 @@
   (symbol (lib_id "Diode:1N4148") (at 146.05 78.74 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d2f7499a-28b9-4444-8dbf-c8e6b28f751e)
-    (property "Reference" "D8" (at 146.05 72.39 0)
+    (property "Reference" "D36" (at 146.05 72.39 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 146.05 74.93 0)
@@ -4623,9 +4209,6 @@
     (pin "2" (uuid feab69d5-a725-4e90-9b47-8a20caad1bd7))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D8") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D36") (unit 1)
         )
@@ -4636,7 +4219,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 133.35 181.61 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d2ff81bb-9525-42e0-b2b1-c5c3d8336aaa)
-    (property "Reference" "Q15" (at 133.35 187.96 90)
+    (property "Reference" "Q13" (at 133.35 187.96 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 133.35 190.5 90)
@@ -4653,9 +4236,6 @@
     (pin "3" (uuid d28921aa-27d3-4232-a4fc-55f3ff1c682a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q15") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q13") (unit 1)
         )
@@ -4666,7 +4246,7 @@
   (symbol (lib_id "Diode:1N4148") (at 148.59 34.29 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d3c827bb-8f27-45f1-a3b7-642b6963d068)
-    (property "Reference" "D4" (at 148.59 27.94 0)
+    (property "Reference" "D38" (at 148.59 27.94 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 148.59 30.48 0)
@@ -4688,9 +4268,6 @@
     (pin "2" (uuid 1e85d55b-eabf-4035-89cb-2c220600ebb7))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D4") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D38") (unit 1)
         )
@@ -4701,7 +4278,7 @@
   (symbol (lib_id "Diode:1N4148") (at 191.77 30.48 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d5740bf2-2ed4-4dec-a649-745865b9badb)
-    (property "Reference" "D35" (at 190.5 22.225 0)
+    (property "Reference" "D47" (at 190.5 22.225 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 195.58 21.59 0)
@@ -4723,9 +4300,6 @@
     (pin "2" (uuid 7fdd601e-374d-41de-95e9-c904fbb29214))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D35") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D47") (unit 1)
         )
@@ -4736,7 +4310,7 @@
   (symbol (lib_id "Device:LED") (at 46.99 96.52 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d5c690a2-5e8b-4ac3-902a-3355e5477121)
-    (property "Reference" "D43" (at 45.4025 90.17 0)
+    (property "Reference" "D3" (at 45.4025 90.17 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 45.4025 92.71 0)
@@ -4752,9 +4326,6 @@
     (pin "2" (uuid f937910e-bf24-4aff-8f98-679d9a4316ea))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D43") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D3") (unit 1)
         )
@@ -4765,7 +4336,7 @@
   (symbol (lib_id "Device:LED") (at 187.96 139.7 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d81bdc59-bcb6-4a98-895c-c9be4525e6d3)
-    (property "Reference" "D47" (at 186.3725 133.35 0)
+    (property "Reference" "D41" (at 186.3725 133.35 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 186.3725 135.89 0)
@@ -4781,9 +4352,6 @@
     (pin "2" (uuid 1396d21a-d17d-4328-ae8e-32b394f8f286))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D47") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D41") (unit 1)
         )
@@ -4794,7 +4362,7 @@
   (symbol (lib_id "Transistor_BJT:MMBT3904") (at 130.81 93.98 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid dad8f536-dc43-45cf-b90f-ab2c622aa3cc)
-    (property "Reference" "Q7" (at 130.81 100.33 90)
+    (property "Reference" "Q10" (at 130.81 100.33 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "MMBT3904" (at 130.81 102.87 90)
@@ -4811,9 +4379,6 @@
     (pin "3" (uuid 41121a9d-91d9-47d7-ad5a-539d340c58ed))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "Q7") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "Q10") (unit 1)
         )
@@ -4824,7 +4389,7 @@
   (symbol (lib_id "Diode:1N4148") (at 189.23 74.93 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid db5748ad-3516-4bb9-904d-7976d76cbc9e)
-    (property "Reference" "D31" (at 187.96 66.675 0)
+    (property "Reference" "D43" (at 187.96 66.675 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 190.5 66.675 0)
@@ -4846,9 +4411,6 @@
     (pin "2" (uuid 0ade8653-1ab5-4a6e-8b5c-9b422245ef09))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D31") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D43") (unit 1)
         )
@@ -4859,7 +4421,7 @@
   (symbol (lib_id "Diode:1N4148") (at 148.59 166.37 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid dc4cd6b7-cd69-4948-bfa2-b31a9b9254bd)
-    (property "Reference" "D16" (at 148.59 160.02 0)
+    (property "Reference" "D39" (at 148.59 160.02 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 148.59 162.56 0)
@@ -4881,9 +4443,6 @@
     (pin "2" (uuid f2e3f4b6-0db2-478c-9316-302d42a62bc1))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D16") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D39") (unit 1)
         )
@@ -4894,7 +4453,7 @@
   (symbol (lib_id "Diode:1N4148") (at 97.79 161.29 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid dd95481e-b111-457f-80c4-da6b6c344521)
-    (property "Reference" "D21" (at 96.52 153.035 0)
+    (property "Reference" "D23" (at 96.52 153.035 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 99.06 153.035 0)
@@ -4916,9 +4475,6 @@
     (pin "2" (uuid 09055435-18d9-45f1-9897-7dc368d08add))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D21") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D23") (unit 1)
         )
@@ -4929,7 +4485,7 @@
   (symbol (lib_id "Diode:1N4148") (at 102.87 166.37 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid df7e63d0-147e-4a2f-b8b2-da7adc9634b7)
-    (property "Reference" "D15" (at 102.87 160.02 0)
+    (property "Reference" "D27" (at 102.87 160.02 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 102.87 162.56 0)
@@ -4951,9 +4507,6 @@
     (pin "2" (uuid 96da8f1f-4709-4e56-a989-6b0eb228d383))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D15") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D27") (unit 1)
         )
@@ -4964,7 +4517,7 @@
   (symbol (lib_id "power:+5VP") (at 198.12 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid dfd53fbb-bccd-4552-8318-a91b34ab766b)
-    (property "Reference" "#PWR050" (at 194.31 96.52 0)
+    (property "Reference" "#PWR069" (at 194.31 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 201.93 96.52 90)
@@ -4979,9 +4532,6 @@
     (pin "1" (uuid caf42369-4660-4297-ac41-89bfa3fd9733))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR050") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR069") (unit 1)
         )
@@ -4992,7 +4542,7 @@
   (symbol (lib_id "Diode:1N4148") (at 57.15 165.1 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e168ab17-0eb9-403f-b798-d02def52e9ad)
-    (property "Reference" "D14" (at 65.405 163.83 0)
+    (property "Reference" "D13" (at 65.405 163.83 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 65.405 166.37 0)
@@ -5014,9 +4564,6 @@
     (pin "2" (uuid 102a523e-f257-459e-ac68-1f39793a0375))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D14") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D13") (unit 1)
         )
@@ -5027,7 +4574,7 @@
   (symbol (lib_id "Device:R_US") (at 133.35 40.64 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e735407e-14f5-4ff3-a75e-9c9ee2fefd55)
-    (property "Reference" "R2" (at 135.89 40.64 90)
+    (property "Reference" "R39" (at 135.89 40.64 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 138.43 40.64 90)
@@ -5043,12 +4590,6 @@
     (pin "2" (uuid 92a8a3aa-d63a-4a6d-900e-417edc96fd0a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R25") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R39") (unit 1)
         )
@@ -5059,7 +4600,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 135.89 81.28 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ea9b0087-bf64-48ee-b53a-3f735e0314e6)
-    (property "Reference" "SW7" (at 135.89 73.66 0)
+    (property "Reference" "SW9" (at 135.89 73.66 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 135.89 76.2 0)
@@ -5076,12 +4617,6 @@
     (pin "3" (uuid d1144240-9a33-4c47-8d42-ca931f3bf24f))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW7") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW10") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW9") (unit 1)
         )
@@ -5092,7 +4627,7 @@
   (symbol (lib_id "power:+5VP") (at 107.95 184.15 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ec3e1713-db3d-455e-aaab-48749a2ebf2e)
-    (property "Reference" "#PWR070" (at 104.14 184.15 0)
+    (property "Reference" "#PWR056" (at 104.14 184.15 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 111.76 184.15 90)
@@ -5107,9 +4642,6 @@
     (pin "1" (uuid 82b54759-ca9b-4f21-9a3c-6e74a5db6f4a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR070") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR056") (unit 1)
         )
@@ -5120,7 +4652,7 @@
   (symbol (lib_id "Device:R_US") (at 87.63 172.72 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ec4b70c2-2d53-40b7-95f1-f9fd00a55865)
-    (property "Reference" "R2" (at 90.17 172.72 90)
+    (property "Reference" "R32" (at 90.17 172.72 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "100K" (at 92.71 172.72 90)
@@ -5136,12 +4668,6 @@
     (pin "2" (uuid 9756cf23-90e4-4f71-9a27-210afc9a59dd))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "R2") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R49") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R32") (unit 1)
         )
@@ -5152,7 +4678,7 @@
   (symbol (lib_id "Device:R_US") (at 196.85 184.15 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ecbdd8a7-9e90-4262-9508-a5f327406d5b)
-    (property "Reference" "R46" (at 196.85 177.8 90)
+    (property "Reference" "R52" (at 196.85 177.8 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 196.85 180.34 90)
@@ -5168,9 +4694,6 @@
     (pin "2" (uuid 548e8733-51c0-44a0-80bb-1cb5ccfc1e2d))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R46") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R52") (unit 1)
         )
@@ -5181,7 +4704,7 @@
   (symbol (lib_id "power:+5VP") (at 58.42 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ecc4ba54-3689-4e24-bf50-34b08c74c1fc)
-    (property "Reference" "#PWR056" (at 54.61 96.52 0)
+    (property "Reference" "#PWR046" (at 54.61 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "+5VP" (at 62.23 96.52 90)
@@ -5196,9 +4719,6 @@
     (pin "1" (uuid c00a19ea-5a89-4438-ac2b-161fd72788a3))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR056") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR046") (unit 1)
         )
@@ -5209,7 +4729,7 @@
   (symbol (lib_id "Device:R_US") (at 55.88 139.7 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid edf90a9f-2d4d-4946-aad5-dbfc4848c615)
-    (property "Reference" "R38" (at 55.88 133.35 90)
+    (property "Reference" "R27" (at 55.88 133.35 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 55.88 135.89 90)
@@ -5225,9 +4745,6 @@
     (pin "2" (uuid d76bae1e-3d4a-4106-a82e-afa8db108e41))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R38") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R27") (unit 1)
         )
@@ -5238,7 +4755,7 @@
   (symbol (lib_id "Device:LED") (at 142.24 184.15 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid eed2d637-894f-4909-af75-d1a616116da3)
-    (property "Reference" "D49" (at 140.6525 177.8 0)
+    (property "Reference" "D33" (at 140.6525 177.8 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 140.6525 180.34 0)
@@ -5254,9 +4771,6 @@
     (pin "2" (uuid c32de112-18aa-40b1-82de-cec4f484dd07))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D49") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D33") (unit 1)
         )
@@ -5284,12 +4798,6 @@
     (pin "3" (uuid d3d1905a-cd6a-4dcd-ae8e-05a9164153aa))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW16") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW16") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW16") (unit 1)
         )
@@ -5300,7 +4808,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 43.18 81.28 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid f050b584-4eae-4dc2-ae41-c56bee00874a)
-    (property "Reference" "SW5" (at 43.18 73.66 0)
+    (property "Reference" "SW1" (at 43.18 73.66 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 43.18 76.2 0)
@@ -5317,12 +4825,6 @@
     (pin "3" (uuid 2b71de6c-329e-48e4-9d3e-c79ad8aa2613))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW5") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW2") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW1") (unit 1)
         )
@@ -5333,7 +4835,7 @@
   (symbol (lib_id "Switch:SW_SPDT") (at 184.15 124.46 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid f3042e47-aa92-4503-8590-3a3fc2de6ec6)
-    (property "Reference" "SW15" (at 184.15 116.84 0)
+    (property "Reference" "SW14" (at 184.15 116.84 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "SW_SPDT" (at 184.15 119.38 0)
@@ -5350,12 +4852,6 @@
     (pin "3" (uuid e136f7be-0b4c-4c62-a545-781d5ab162d9))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
-          (reference "SW15") (unit 1)
-        )
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "SW15") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "SW14") (unit 1)
         )
@@ -5366,7 +4862,7 @@
   (symbol (lib_id "Device:R_US") (at 58.42 182.88 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid f4976d9f-7a15-49a4-bac3-e56d7ca60307)
-    (property "Reference" "R52" (at 58.42 176.53 90)
+    (property "Reference" "R28" (at 58.42 176.53 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 58.42 179.07 90)
@@ -5382,9 +4878,6 @@
     (pin "2" (uuid a3b7c6a1-fa08-40ac-aa77-561e95effa12))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R52") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R28") (unit 1)
         )
@@ -5395,7 +4888,7 @@
   (symbol (lib_id "Device:LED") (at 140.97 139.7 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid f517cb8e-e132-47a2-b313-d6b6ff319461)
-    (property "Reference" "D46" (at 139.3825 133.35 0)
+    (property "Reference" "D29" (at 139.3825 133.35 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "LED" (at 139.3825 135.89 0)
@@ -5411,9 +4904,6 @@
     (pin "2" (uuid 73d8bdee-e038-40e1-b984-772959364b9a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D46") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D29") (unit 1)
         )
@@ -5424,7 +4914,7 @@
   (symbol (lib_id "Diode:1N4148") (at 95.25 115.57 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid f6ac8e07-d011-4513-bc0c-77d72e46cb7f)
-    (property "Reference" "D25" (at 93.98 107.315 0)
+    (property "Reference" "D20" (at 93.98 107.315 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 96.52 107.315 0)
@@ -5446,9 +4936,6 @@
     (pin "2" (uuid 52d2ae53-49fd-409e-9b42-c4080aaf42c4))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D25") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D20") (unit 1)
         )
@@ -5459,7 +4946,7 @@
   (symbol (lib_id "Diode:1N4148") (at 53.34 78.74 180) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid fc455f62-cc71-4282-b42e-c3fb56799e9d)
-    (property "Reference" "D6" (at 53.34 72.39 0)
+    (property "Reference" "D10" (at 53.34 72.39 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 53.34 74.93 0)
@@ -5481,9 +4968,6 @@
     (pin "2" (uuid ce3a327e-83b6-4d1c-8cd8-632a6c42e31e))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D6") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "D10") (unit 1)
         )
@@ -5494,7 +4978,7 @@
   (symbol (lib_id "power:GNDPWR") (at 128.27 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid fda0aec3-1162-4698-b1a9-dd42e7fb8fca)
-    (property "Reference" "#PWR045" (at 123.19 52.07 0)
+    (property "Reference" "#PWR059" (at 123.19 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 124.46 51.943 90)
@@ -5509,9 +4993,6 @@
     (pin "1" (uuid f891ec1b-172b-4dfe-8372-2e8c58dd827a))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR045") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR059") (unit 1)
         )
@@ -5522,7 +5003,7 @@
   (symbol (lib_id "Device:R_US") (at 104.14 184.15 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid feab297f-15cb-43dd-a8e5-aa270facf5b2)
-    (property "Reference" "R50" (at 104.14 177.8 90)
+    (property "Reference" "R36" (at 104.14 177.8 90)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "510" (at 104.14 180.34 90)
@@ -5538,9 +5019,6 @@
     (pin "2" (uuid 512b1140-4dc5-4710-b3c1-f4882804716c))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "R50") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "R36") (unit 1)
         )
@@ -5551,7 +5029,7 @@
   (symbol (lib_id "power:GNDPWR") (at 81.28 52.07 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ff0f03b5-a03b-4a93-9ea3-0af2528bf1ca)
-    (property "Reference" "#PWR043" (at 76.2 52.07 0)
+    (property "Reference" "#PWR051" (at 76.2 52.07 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 77.47 51.943 90)
@@ -5566,9 +5044,6 @@
     (pin "1" (uuid e149b455-a28c-487b-9426-25a4bb5087db))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR043") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR051") (unit 1)
         )
@@ -5579,7 +5054,7 @@
   (symbol (lib_id "power:GNDPWR") (at 125.73 96.52 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid ff5445d9-59d3-45bb-a58c-0b85bc5e6f5a)
-    (property "Reference" "#PWR051" (at 120.65 96.52 0)
+    (property "Reference" "#PWR057" (at 120.65 96.52 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Value" "GNDPWR" (at 121.92 96.393 90)
@@ -5594,9 +5069,6 @@
     (pin "1" (uuid c4099b0d-0a4f-49f4-af58-84dbf55fb49f))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "#PWR051") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e/496d5152-c75e-47fa-8ac8-26470d6ebc6e"
           (reference "#PWR057") (unit 1)
         )

@@ -3951,7 +3951,7 @@
   (symbol (lib_id "Diode:1N4148") (at 93.345 159.385 0) (mirror x) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 9d78570f-ed9d-4701-9206-7584897c1098)
-    (property "Reference" "D1" (at 93.345 165.735 0)
+    (property "Reference" "D54" (at 93.345 165.735 0)
       (effects (font (size 1.27 1.27)))
     )
     (property "Value" "1N4148" (at 93.345 163.195 0)
@@ -3973,9 +3973,6 @@
     (pin "2" (uuid 675a6642-9fb7-4af1-9c31-72caf0c7d009))
     (instances
       (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/fc856ee8-c3d8-47ae-960c-67b19852322e"
-          (reference "D1") (unit 1)
-        )
         (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b/ddf7144f-f29e-4cee-8c94-a9d45bde7149"
           (reference "D54") (unit 1)
         )
