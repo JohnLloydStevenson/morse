@@ -1,48 +1,89 @@
-(kicad_sch (version 20230121) (generator eeschema)
-
-  (uuid bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b)
-
-  (paper "A4")
-
-  (lib_symbols
-  )
-
-
-  (sheet (at 178.435 50.165) (size 81.28 93.98) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid ddf7144f-f29e-4cee-8c94-a9d45bde7149)
-    (property "Sheetname" "motherboard" (at 178.435 49.4534 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "motherboard.kicad_sch" (at 178.435 144.7296 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b" (page "3"))
-      )
-    )
-  )
-
-  (sheet (at 27.305 52.705) (size 109.22 94.615) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0000))
-    (uuid fc856ee8-c3d8-47ae-960c-67b19852322e)
-    (property "Sheetname" "interface" (at 27.305 51.9934 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "interface.kicad_sch" (at 27.305 147.9046 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "morse"
-        (path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b" (page "2"))
-      )
-    )
-  )
-
-  (sheet_instances
-    (path "/" (page "1"))
-  )
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 178.435 50.165)
+		(size 81.28 93.98)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ddf7144f-f29e-4cee-8c94-a9d45bde7149")
+		(property "Sheetname" "motherboard"
+			(at 178.435 49.4534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motherboard.kicad_sch"
+			(at 178.435 144.7296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "morse"
+				(path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.305 52.705)
+		(size 109.22 94.615)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fc856ee8-c3d8-47ae-960c-67b19852322e")
+		(property "Sheetname" "interface"
+			(at 27.305 51.9934 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "interface.kicad_sch"
+			(at 27.305 147.9046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "morse"
+				(path "/bb7b42eb-f28f-4fee-90a5-3d4bf2eb069b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
 )
