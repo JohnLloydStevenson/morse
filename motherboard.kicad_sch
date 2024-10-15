@@ -4808,12 +4808,6 @@
 		(uuid "60f89a5d-c532-463d-8ef6-f9fa1876b5fd")
 	)
 	(junction
-		(at 97.155 159.385)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "62c1f91a-7cc6-458a-b058-f781f9bc21b8")
-	)
-	(junction
 		(at 106.045 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4940,6 +4934,12 @@
 		(uuid "e70b30aa-5267-4741-8d61-b8aba9e34b1e")
 	)
 	(junction
+		(at 95.25 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed2f86ce-1c45-4844-9b2c-1b4c52703590")
+	)
+	(junction
 		(at 100.33 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4992,11 +4992,11 @@
 		(uuid "586b906e-3b7f-4723-af56-4b324b6d2ffb")
 	)
 	(no_connect
-		(at 120.015 164.465)
+		(at 118.11 163.83)
 		(uuid "6329673e-e595-4c84-a2fc-14c6f45e0547")
 	)
 	(no_connect
-		(at 120.015 182.245)
+		(at 118.11 181.61)
 		(uuid "920f6e47-fd44-4b24-ab60-cc2303811bb3")
 	)
 	(no_connect
@@ -5205,16 +5205,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.155 159.385) (xy 97.155 177.165)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "369f69e4-5c77-46df-acff-495193d049f3")
-	)
-	(wire
-		(pts
 			(xy 35.56 34.925) (xy 35.56 38.735)
 		)
 		(stroke
@@ -5272,6 +5262,16 @@
 			(type default)
 		)
 		(uuid "4f2da7da-a6e0-4edd-92ca-2511a207323d")
+	)
+	(wire
+		(pts
+			(xy 95.25 156.21) (xy 95.25 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "503828ab-bbde-4ef4-bcf4-b901ea42b0b2")
 	)
 	(wire
 		(pts
@@ -5402,6 +5402,16 @@
 			(type default)
 		)
 		(uuid "758c27c4-328f-4fec-a6a6-3e702e5eb6fc")
+	)
+	(wire
+		(pts
+			(xy 95.25 158.75) (xy 95.25 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76c16e65-76a0-4747-959d-6785205981d3")
 	)
 	(wire
 		(pts
@@ -5789,7 +5799,7 @@
 	)
 	(global_label "STEP9"
 		(shape input)
-		(at 120.015 159.385 0)
+		(at 118.11 158.75 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5799,7 +5809,7 @@
 		)
 		(uuid "076027d5-142c-4999-b085-b6cfdad51cba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 159.385 0)
+			(at 126.9008 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5833,7 +5843,7 @@
 	)
 	(global_label "STEP13"
 		(shape input)
-		(at 120.015 161.925 0)
+		(at 118.11 161.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5843,7 +5853,7 @@
 		)
 		(uuid "0d96f801-3ae1-46db-8064-bf4a84b325da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.0153 161.925 0)
+			(at 128.1103 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5855,7 +5865,7 @@
 	)
 	(global_label "STEP13"
 		(shape input)
-		(at 120.015 179.705 0)
+		(at 118.11 179.07 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5865,7 +5875,7 @@
 		)
 		(uuid "124179ed-567b-4f26-b571-2e57d3549c2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.0153 179.705 0)
+			(at 128.1103 179.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5921,7 +5931,7 @@
 	)
 	(global_label "RESET_RAW"
 		(shape input)
-		(at 89.535 159.385 180)
+		(at 87.63 158.75 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5931,7 +5941,7 @@
 		)
 		(uuid "2369e3e2-048c-4876-9c6d-ec1b0de0d4cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 76.0271 159.385 0)
+			(at 74.1221 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5965,7 +5975,7 @@
 	)
 	(global_label "STEP4"
 		(shape input)
-		(at 120.015 169.545 0)
+		(at 118.11 168.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5975,7 +5985,7 @@
 		)
 		(uuid "364cc53f-5580-4bb4-a855-d786721438f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 169.545 0)
+			(at 126.9008 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6251,7 +6261,7 @@
 	)
 	(global_label "STEP4"
 		(shape input)
-		(at 120.015 151.765 0)
+		(at 118.11 151.13 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6261,7 +6271,7 @@
 		)
 		(uuid "7d05fbcf-e44a-402e-8ac3-c4e30c9a4d6f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 151.765 0)
+			(at 126.9008 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6273,7 +6283,7 @@
 	)
 	(global_label "STEP5"
 		(shape input)
-		(at 120.015 172.085 0)
+		(at 118.11 171.45 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6283,7 +6293,7 @@
 		)
 		(uuid "7dbf64e9-78e3-4379-b118-d6df2ff7ea80")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 172.085 0)
+			(at 126.9008 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6295,7 +6305,7 @@
 	)
 	(global_label "STEP7"
 		(shape input)
-		(at 120.015 174.625 0)
+		(at 118.11 173.99 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6305,7 +6315,7 @@
 		)
 		(uuid "7fd67b95-81ab-4b8f-b9ee-8add4fda43e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 174.625 0)
+			(at 126.9008 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6339,7 +6349,7 @@
 	)
 	(global_label "STEP9"
 		(shape input)
-		(at 120.015 177.165 0)
+		(at 118.11 176.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6349,7 +6359,7 @@
 		)
 		(uuid "850814d0-d8c8-41cb-a0d8-761bff58a42b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 177.165 0)
+			(at 126.9008 176.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6493,7 +6503,7 @@
 	)
 	(global_label "STEP7"
 		(shape input)
-		(at 120.015 156.845 0)
+		(at 118.11 156.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6503,7 +6513,7 @@
 		)
 		(uuid "91f91dd8-b4db-4104-a215-1fb24ea955dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 156.845 0)
+			(at 126.9008 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6977,7 +6987,7 @@
 	)
 	(global_label "STEP5"
 		(shape input)
-		(at 120.015 154.305 0)
+		(at 118.11 153.67 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6987,7 +6997,7 @@
 		)
 		(uuid "eedebc43-9a1e-4df4-a440-96e975f9f4c3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8058 154.305 0)
+			(at 126.9008 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8715,16 +8725,16 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Rotary2x6")
-		(at 107.315 167.005 0)
+		(at 105.41 166.37 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "47ee2485-9423-4f32-ace0-a1c53d2f1f6f")
 		(property "Reference" "SW20"
-			(at 108.585 147.32 0)
+			(at 106.68 186.055 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8732,7 +8742,7 @@
 			)
 		)
 		(property "Value" "SW_Rotary2x6"
-			(at 108.585 149.86 0)
+			(at 106.68 183.515 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8740,7 +8750,7 @@
 			)
 		)
 		(property "Footprint" "Custom:RotarySwitch_2P6T"
-			(at 104.775 151.765 0)
+			(at 102.87 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8749,7 +8759,7 @@
 			)
 		)
 		(property "Datasheet" "http://cdn-reichelt.de/documents/datenblatt/C200/DS-Serie%23LOR.pdf"
-			(at 104.775 151.765 0)
+			(at 102.87 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8758,7 +8768,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 107.315 167.005 0)
+			(at 105.41 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10669,7 +10679,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 93.345 159.385 0)
+		(at 91.44 158.75 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10679,7 +10689,7 @@
 		(fields_autoplaced yes)
 		(uuid "9d78570f-ed9d-4701-9206-7584897c1098")
 		(property "Reference" "D54"
-			(at 93.345 165.735 0)
+			(at 91.44 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10687,7 +10697,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 93.345 163.195 0)
+			(at 91.44 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10695,7 +10705,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 93.345 159.385 0)
+			(at 91.44 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10704,7 +10714,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 93.345 159.385 0)
+			(at 91.44 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10713,7 +10723,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 93.345 159.385 0)
+			(at 91.44 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10722,7 +10732,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 93.345 159.385 0)
+			(at 91.44 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10731,7 +10741,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 93.345 159.385 0)
+			(at 91.44 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
