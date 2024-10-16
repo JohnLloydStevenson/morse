@@ -82462,6 +82462,17 @@
 			)
 		)
 	)
+	(gr_circle
+		(center 53.075 123.8)
+		(end 59.077552 123.8)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill solid)
+		(layer "Cmts.User")
+		(uuid "70f0ce9c-ec70-46b4-a4b6-a7fc46cf94b1")
+	)
 	(gr_poly
 		(pts
 			(xy 40.475 36.4) (xy 292.55 36.4) (xy 292.55 140.625) (xy 65.55 140.625) (xy 65.35 140.425) (xy 65.35 106.55)
