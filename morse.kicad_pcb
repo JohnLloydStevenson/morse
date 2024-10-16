@@ -105,7 +105,7 @@
 			(dxfusepcbnewfont yes)
 			(psnegative no)
 			(psa4output no)
-			(plotreference no)
+			(plotreference yes)
 			(plotvalue yes)
 			(plotfptext yes)
 			(plotinvisibletext no)
@@ -9617,7 +9617,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 2.5 3.5 90)
+			(at 1.4625 -3.625 90)
 			(layer "F.Fab")
 			(uuid "9b193e88-3658-42f8-b73b-fd916fb913e6")
 			(effects
@@ -21496,7 +21496,7 @@
 			)
 		)
 		(property "Value" "4K7"
-			(at 0 -1.82 90)
+			(at -1.05 -2.3 90)
 			(layer "B.SilkS")
 			(uuid "cf2c2e68-06ec-4fc0-8e72-1fbb3e886d82")
 			(effects
@@ -23938,7 +23938,7 @@
 			)
 		)
 		(property "Value" "100K"
-			(at 0 -1.82 90)
+			(at 4.525 -0.2 90)
 			(layer "B.Fab")
 			(uuid "697d8623-4171-4e79-a56b-019b42a98321")
 			(effects
@@ -32637,7 +32637,7 @@
 			)
 		)
 		(property "Value" "510"
-			(at 0 -1.65 90)
+			(at 3.7125 -0.025 90)
 			(layer "B.SilkS")
 			(uuid "d09a70e1-72c8-4fb7-9d87-2b6dad5ec173")
 			(effects
@@ -33289,7 +33289,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at -1.475 2.1 0)
+			(at 3.3 0.025 0)
 			(layer "B.SilkS")
 			(uuid "2a8c128a-9e53-4b34-964d-3ad3eb117265")
 			(effects
@@ -33503,7 +33503,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 0 -1.82 90)
+			(at -3.62 -0.1808 90)
 			(layer "B.SilkS")
 			(uuid "812e3f31-df7b-42ff-9a5c-395c54adf183")
 			(effects
@@ -34812,7 +34812,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 0 2.225 90)
+			(at 3.87 0.1058 90)
 			(layer "B.SilkS")
 			(uuid "c2cec354-f13e-412e-9d63-5311e00656ca")
 			(effects
@@ -39600,7 +39600,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 0 -1.82 90)
+			(at -1.4875 0 90)
 			(layer "B.SilkS")
 			(uuid "680f3882-1f87-4337-97c6-76919ea7b7f5")
 			(effects
@@ -46916,7 +46916,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 0 -1.82 90)
+			(at 3.11 -2.2654 90)
 			(layer "B.SilkS")
 			(uuid "5eac700e-3bd9-48e5-b6e5-581c77c4823c")
 			(effects
@@ -47115,7 +47115,7 @@
 			(uuid "35b89aff-838b-4129-a7b0-89d09b28a724")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0.51 -0.2654 90)
 			(layer "B.Fab")
 			(uuid "46448ba0-033b-4b71-9ec2-1a766bb1111d")
 			(effects
@@ -56734,7 +56734,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 5.675 0.175 90)
+			(at -1.4875 0 90)
 			(layer "B.SilkS")
 			(uuid "5f5a80bc-7f2b-411d-99ed-34c2f4305a63")
 			(effects
@@ -60108,7 +60108,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 0 -1.82 0)
+			(at -3.375 -1.2875 0)
 			(layer "B.Fab")
 			(uuid "0a14516b-6a05-4789-a0e8-83ff19ec4397")
 			(effects
@@ -73536,7 +73536,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 0.0904 19.33 0)
+			(at 0.0654 2.185 0)
 			(layer "B.SilkS")
 			(uuid "5530bb31-8698-48ec-a804-49c9851d1adb")
 			(effects
@@ -77110,7 +77110,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
-			(at 0 1.82 0)
+			(at 0 0 0)
 			(layer "B.SilkS")
 			(uuid "25f7d190-1a33-4451-b25e-fb9283b94503")
 			(effects
@@ -80109,7 +80109,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 0 -1.82 90)
+			(at 1.4875 0 90)
 			(layer "B.SilkS")
 			(uuid "42b7213d-548f-4ec4-9c54-fa7138abf759")
 			(effects
@@ -81728,7 +81728,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 0 -1.82 90)
+			(at 1.4875 0 90)
 			(layer "B.SilkS")
 			(uuid "8412f178-fa44-449c-86f6-28f4466aabcc")
 			(effects
