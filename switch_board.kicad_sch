@@ -3035,7 +3035,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "1M"
 			(at 402.59 186.69 90)
 			(effects
 				(font
@@ -3043,7 +3043,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 402.844 189.484 90)
 			(effects
 				(font
@@ -3103,7 +3103,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "100K"
 			(at 421.64 125.73 90)
 			(effects
 				(font
@@ -3111,7 +3111,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 421.894 128.524 90)
 			(effects
 				(font
@@ -3171,7 +3171,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "1M"
 			(at 402.59 135.89 90)
 			(effects
 				(font
@@ -3179,7 +3179,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 402.844 138.684 90)
 			(effects
 				(font
@@ -3382,7 +3382,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "100K"
 			(at 421.64 95.25 90)
 			(effects
 				(font
@@ -3390,7 +3390,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 421.894 98.044 90)
 			(effects
 				(font
@@ -3528,7 +3528,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "47K"
 			(at 436.88 144.7799 0)
 			(effects
 				(font
@@ -3537,7 +3537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 435.356 143.764 90)
 			(effects
 				(font
@@ -3598,7 +3598,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "47K"
 			(at 436.88 195.5799 0)
 			(effects
 				(font
@@ -3607,7 +3607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 435.356 194.564 90)
 			(effects
 				(font
@@ -3810,7 +3810,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "100K"
 			(at 421.64 176.53 90)
 			(effects
 				(font
@@ -3818,7 +3818,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 421.894 179.324 90)
 			(effects
 				(font
@@ -3886,7 +3886,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
 			(at 445.77 169.2148 0)
 			(effects
 				(font
@@ -4098,7 +4098,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
 			(at 445.77 86.6648 0)
 			(effects
 				(font
@@ -4378,7 +4378,7 @@
 				)
 			)
 		)
-		(property "Value" "R_US"
+		(property "Value" "1M"
 			(at 402.59 105.41 90)
 			(effects
 				(font
@@ -4386,7 +4386,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 402.844 108.204 90)
 			(effects
 				(font
