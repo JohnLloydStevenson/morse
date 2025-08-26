@@ -300,7 +300,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "028d34d1-c47d-47ec-b607-3f9c308ac4aa")
-		(at 61.75 116.5 180)
+		(at 61.072625 116.034997 180)
 		(property "Reference" "SW13"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -451,7 +451,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "03fe49ee-4866-4fcd-8e0d-665b518dafa3")
-		(at -192.86 225.57)
+		(at 59.58 182.18)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q23"
@@ -715,7 +715,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm_Socket"
 		(layer "F.Cu")
 		(uuid "04d72535-e679-4fc3-93ef-bfdacec4bd15")
-		(at 428.63 118.01)
+		(at 436.217563 55.721876)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U4"
@@ -1295,7 +1295,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "073e806a-b9aa-45d7-96b7-54b77b022437")
-		(at 223.486354 290.072978)
+		(at 324.647563 69.236876)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R39"
@@ -1508,7 +1508,7 @@
 	(footprint "Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "0b027224-0ba0-464d-96b1-31962c55e245")
-		(at 398.7825 107.9725 -90)
+		(at 406.370063 45.684376 -90)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, , diameter*width=4.3*1.9mm^2, Capacitor, http://www.vishay.com/docs/45233/krseries.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm  diameter 4.3mm width 1.9mm Capacitor")
 		(property "Reference" "C8"
@@ -1771,7 +1771,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "0d5eddca-245d-4183-b893-4ca587a3db0b")
-		(at 112.75 99.5 180)
+		(at 116.919593 99.189998 180)
 		(property "Reference" "SW12"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -1922,7 +1922,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "0e4bb858-b2bb-4141-a72e-297ef439fd4a")
-		(at 228.906354 288.872978)
+		(at 330.067563 68.036876)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q12"
@@ -2564,7 +2564,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "156e1b9a-d2ef-4618-8d10-62a83788c21b")
-		(at 100.2635 78.285 90)
+		(at 102.817437 78.129999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D43"
@@ -2875,7 +2875,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "16928832-7565-45b4-8108-5662acfae015")
-		(at -187.44 214.23)
+		(at 65 170.84)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R57"
@@ -3088,7 +3088,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "1994230b-32af-403b-8f19-280be868b478")
-		(at 61.75 82.5 180)
+		(at 61.072625 82.344999 180)
 		(property "Reference" "SW4"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -3239,7 +3239,7 @@
 	(footprint "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
 		(layer "F.Cu")
 		(uuid "1eef92a0-acc1-4bc8-a55a-773cedc833dd")
-		(at 135.025 165.15)
+		(at 125.5 125.47)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J4"
@@ -3589,16 +3589,16 @@
 			)
 			(polygon
 				(pts
-					(xy 136.530141 171.63) (xy 136.50993 171.384171) (xy 136.449841 171.144945) (xy 136.351486 170.918744)
-					(xy 136.217508 170.711645) (xy 136.051504 170.52921) (xy 135.857932 170.376336) (xy 135.641992 170.257131)
-					(xy 135.409482 170.174794) (xy 135.166646 170.131539) (xy 134.920007 170.128525) (xy 134.676187 170.165835)
-					(xy 134.441734 170.242466) (xy 134.222946 170.35636) (xy 134.025697 170.504458) (xy 133.855286 170.682784)
-					(xy 133.716288 170.886548) (xy 133.612436 171.110278) (xy 133.546519 171.347965) (xy 133.520308 171.593226)
-					(xy 133.534507 171.839475) (xy 133.588734 172.080099) (xy 133.681532 172.308634) (xy 133.810411 172.518945)
-					(xy 133.971908 172.705382) (xy 134.161687 172.862939) (xy 134.37465 172.987385) (xy 134.605079 173.075377)
-					(xy 134.846785 173.124553) (xy 135.093278 173.133592) (xy 135.337936 173.10225) (xy 135.574191 173.03137)
-					(xy 135.795697 172.922856) (xy 135.996505 172.779621) (xy 136.171223 172.605512) (xy 136.315158 172.405205)
-					(xy 136.424445 172.184079) (xy 136.496149 171.948074) (xy 136.528344 171.703526)
+					(xy 127.005141 131.95) (xy 126.98493 131.704171) (xy 126.924841 131.464945) (xy 126.826486 131.238744)
+					(xy 126.692508 131.031645) (xy 126.526504 130.84921) (xy 126.332932 130.696336) (xy 126.116992 130.577131)
+					(xy 125.884482 130.494794) (xy 125.641646 130.451539) (xy 125.395007 130.448525) (xy 125.151187 130.485835)
+					(xy 124.916734 130.562466) (xy 124.697946 130.67636) (xy 124.500697 130.824458) (xy 124.330286 131.002784)
+					(xy 124.191288 131.206548) (xy 124.087436 131.430278) (xy 124.021519 131.667965) (xy 123.995308 131.913226)
+					(xy 124.009507 132.159475) (xy 124.063734 132.400099) (xy 124.156532 132.628634) (xy 124.285411 132.838945)
+					(xy 124.446908 133.025382) (xy 124.636687 133.182939) (xy 124.84965 133.307385) (xy 125.080079 133.395377)
+					(xy 125.321785 133.444553) (xy 125.568278 133.453592) (xy 125.812936 133.42225) (xy 126.049191 133.35137)
+					(xy 126.270697 133.242856) (xy 126.471505 133.099621) (xy 126.646223 132.925512) (xy 126.790158 132.725205)
+					(xy 126.899445 132.504079) (xy 126.971149 132.268074) (xy 127.003344 132.023526)
 				)
 			)
 		)
@@ -3617,7 +3617,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "1ef7b7dc-343e-4e44-aa86-ea0a8b28c127")
-		(at 100.2635 61.285 90)
+		(at 102.817437 61.285 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D39"
@@ -3928,7 +3928,7 @@
 	(footprint "Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles"
 		(layer "F.Cu")
 		(uuid "202ec2a1-e2b1-4205-9cdd-aefa73a86365")
-		(at 146.175 165.15)
+		(at 125.55 141.47)
 		(descr "TRS 3.5mm, vertical, Thonkiconn, PCB mount, (http://www.qingpu-electronics.com/en/products/WQP-PJ398SM-362.html)")
 		(tags "WQP-PJ398SM WQP-PJ301M-12 TRS 3.5mm mono vertical jack thonkiconn qingpu")
 		(property "Reference" "J5"
@@ -4278,16 +4278,16 @@
 			)
 			(polygon
 				(pts
-					(xy 147.680141 171.63) (xy 147.65993 171.384171) (xy 147.599841 171.144945) (xy 147.501486 170.918744)
-					(xy 147.367508 170.711645) (xy 147.201504 170.52921) (xy 147.007932 170.376336) (xy 146.791992 170.257131)
-					(xy 146.559482 170.174794) (xy 146.316646 170.131539) (xy 146.070007 170.128525) (xy 145.826187 170.165835)
-					(xy 145.591734 170.242466) (xy 145.372946 170.35636) (xy 145.175697 170.504458) (xy 145.005286 170.682784)
-					(xy 144.866288 170.886548) (xy 144.762436 171.110278) (xy 144.696519 171.347965) (xy 144.670308 171.593226)
-					(xy 144.684507 171.839475) (xy 144.738734 172.080099) (xy 144.831532 172.308634) (xy 144.960411 172.518945)
-					(xy 145.121908 172.705382) (xy 145.311687 172.862939) (xy 145.52465 172.987385) (xy 145.755079 173.075377)
-					(xy 145.996785 173.124553) (xy 146.243278 173.133592) (xy 146.487936 173.10225) (xy 146.724191 173.03137)
-					(xy 146.945697 172.922856) (xy 147.146505 172.779621) (xy 147.321223 172.605512) (xy 147.465158 172.405205)
-					(xy 147.574445 172.184079) (xy 147.646149 171.948074) (xy 147.678344 171.703526)
+					(xy 127.055141 147.95) (xy 127.03493 147.704171) (xy 126.974841 147.464945) (xy 126.876486 147.238744)
+					(xy 126.742508 147.031645) (xy 126.576504 146.84921) (xy 126.382932 146.696336) (xy 126.166992 146.577131)
+					(xy 125.934482 146.494794) (xy 125.691646 146.451539) (xy 125.445007 146.448525) (xy 125.201187 146.485835)
+					(xy 124.966734 146.562466) (xy 124.747946 146.67636) (xy 124.550697 146.824458) (xy 124.380286 147.002784)
+					(xy 124.241288 147.206548) (xy 124.137436 147.430278) (xy 124.071519 147.667965) (xy 124.045308 147.913226)
+					(xy 124.059507 148.159475) (xy 124.113734 148.400099) (xy 124.206532 148.628634) (xy 124.335411 148.838945)
+					(xy 124.496908 149.025382) (xy 124.686687 149.182939) (xy 124.89965 149.307385) (xy 125.130079 149.395377)
+					(xy 125.371785 149.444553) (xy 125.618278 149.453592) (xy 125.862936 149.42225) (xy 126.099191 149.35137)
+					(xy 126.320697 149.242856) (xy 126.521505 149.099621) (xy 126.696223 148.925512) (xy 126.840158 148.725205)
+					(xy 126.949445 148.504079) (xy 127.021149 148.268074) (xy 127.053344 148.023526)
 				)
 			)
 		)
@@ -4306,7 +4306,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "206145a5-7ce3-467e-883c-4be9cd06393c")
-		(at 121.5 115.225 -90)
+		(at 125.669593 114.759997 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D36"
@@ -4545,11 +4545,11 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "2104205c-aaf7-469f-b380-3b4a321aa9e2")
-		(at 208.636354 313.792978)
+		(at 81.51 57.25 90)
 		(descr "Through hole straight pin header, 2x08, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x08 2.54mm double row")
 		(property "Reference" "J15"
-			(at 1.27 -2.33 0)
+			(at 1.27 -2.33 90)
 			(layer "F.SilkS")
 			(uuid "0c76cbb2-49e1-4d96-a402-28ad6b75df91")
 			(effects
@@ -4560,7 +4560,7 @@
 			)
 		)
 		(property "Value" "Conn_01x16_Pin"
-			(at 1.27 20.11 0)
+			(at 1.27 20.11 90)
 			(layer "F.Fab")
 			(uuid "b577ee63-4cf2-48f5-88a5-8721e5bbd5ef")
 			(effects
@@ -4571,7 +4571,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4584,7 +4584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4597,7 +4597,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x16, script generated"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4614,6 +4614,26 @@
 		(sheetname "Root")
 		(sheetfile "morse.kicad_sch")
 		(attr through_hole)
+		(fp_line
+			(start 3.87 -1.33)
+			(end 3.87 19.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1e274a1b-995c-414b-9aed-04e3c69d42c6")
+		)
+		(fp_line
+			(start 1.27 -1.33)
+			(end 3.87 -1.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "53383c19-b3ac-4088-81e3-6f984161cbac")
+		)
 		(fp_line
 			(start -1.33 -1.33)
 			(end 0 -1.33)
@@ -4635,14 +4655,14 @@
 			(uuid "a208ee04-c9a3-4c7a-b058-6789eec4cd1b")
 		)
 		(fp_line
-			(start -1.33 1.27)
-			(end -1.33 19.11)
+			(start 1.27 1.27)
+			(end 1.27 -1.33)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "fb0ae66f-4705-40bf-b333-035858ef1f91")
+			(uuid "483d604f-2936-4c7f-a87c-e506209383a7")
 		)
 		(fp_line
 			(start -1.33 1.27)
@@ -4655,6 +4675,16 @@
 			(uuid "7f5b6078-5a9c-4daf-8292-435624bc131a")
 		)
 		(fp_line
+			(start -1.33 1.27)
+			(end -1.33 19.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fb0ae66f-4705-40bf-b333-035858ef1f91")
+		)
+		(fp_line
 			(start -1.33 19.11)
 			(end 3.87 19.11)
 			(stroke
@@ -4663,56 +4693,6 @@
 			)
 			(layer "F.SilkS")
 			(uuid "007daed7-174f-4eef-8931-b0107a9eb7fd")
-		)
-		(fp_line
-			(start 1.27 -1.33)
-			(end 3.87 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "53383c19-b3ac-4088-81e3-6f984161cbac")
-		)
-		(fp_line
-			(start 1.27 1.27)
-			(end 1.27 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "483d604f-2936-4c7f-a87c-e506209383a7")
-		)
-		(fp_line
-			(start 3.87 -1.33)
-			(end 3.87 19.11)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "1e274a1b-995c-414b-9aed-04e3c69d42c6")
-		)
-		(fp_line
-			(start -1.8 -1.8)
-			(end -1.8 19.55)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "92e6eea2-ea6d-42cc-9852-fa0322b779b8")
-		)
-		(fp_line
-			(start -1.8 19.55)
-			(end 4.35 19.55)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "0d127e03-7353-460c-8ecb-a527d9f0e575")
 		)
 		(fp_line
 			(start 4.35 -1.8)
@@ -4725,6 +4705,16 @@
 			(uuid "f4786c36-0d3f-445e-b1be-e9002158a2b6")
 		)
 		(fp_line
+			(start -1.8 -1.8)
+			(end -1.8 19.55)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "92e6eea2-ea6d-42cc-9852-fa0322b779b8")
+		)
+		(fp_line
 			(start 4.35 19.55)
 			(end 4.35 -1.8)
 			(stroke
@@ -4735,34 +4725,14 @@
 			(uuid "7f00f8ba-05a8-4a13-90c9-4114b8318dd1")
 		)
 		(fp_line
-			(start -1.27 0)
-			(end 0 -1.27)
+			(start -1.8 19.55)
+			(end 4.35 19.55)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "66b1b5fc-190f-4300-9764-131116292050")
-		)
-		(fp_line
-			(start -1.27 19.05)
-			(end -1.27 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "2b2da163-1961-449a-b7ff-b3d83cab81c0")
-		)
-		(fp_line
-			(start 0 -1.27)
-			(end 3.81 -1.27)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "cd799ee7-b7b6-4a08-b4dc-58a020be9339")
+			(layer "F.CrtYd")
+			(uuid "0d127e03-7353-460c-8ecb-a527d9f0e575")
 		)
 		(fp_line
 			(start 3.81 -1.27)
@@ -4775,6 +4745,26 @@
 			(uuid "1b93e113-0fa6-42f2-9452-f2f0a5b7ebbe")
 		)
 		(fp_line
+			(start 0 -1.27)
+			(end 3.81 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cd799ee7-b7b6-4a08-b4dc-58a020be9339")
+		)
+		(fp_line
+			(start -1.27 0)
+			(end 0 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "66b1b5fc-190f-4300-9764-131116292050")
+		)
+		(fp_line
 			(start 3.81 19.05)
 			(end -1.27 19.05)
 			(stroke
@@ -4784,8 +4774,18 @@
 			(layer "F.Fab")
 			(uuid "b884fa27-3748-4314-a4bb-4a210de37fb0")
 		)
+		(fp_line
+			(start -1.27 19.05)
+			(end -1.27 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2b2da163-1961-449a-b7ff-b3d83cab81c0")
+		)
 		(fp_text user "${REFERENCE}"
-			(at 1.27 8.89 90)
+			(at 1.27 8.89 360)
 			(layer "F.Fab")
 			(uuid "2524f9e0-d24e-46fb-85bf-2933cd29e632")
 			(effects
@@ -4796,7 +4796,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4812,7 +4812,7 @@
 			(uuid "ede2bcaa-a3b9-42c8-b080-c685628255bf")
 		)
 		(pad "2" thru_hole oval
-			(at 2.54 0)
+			(at 2.54 0 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4828,7 +4828,7 @@
 			(uuid "0ff61800-5407-4253-beea-438524e4c155")
 		)
 		(pad "3" thru_hole oval
-			(at 0 2.54)
+			(at 0 2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4844,7 +4844,7 @@
 			(uuid "bbcba635-9f10-47f2-8986-449fe522e89b")
 		)
 		(pad "4" thru_hole oval
-			(at 2.54 2.54)
+			(at 2.54 2.54 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4860,7 +4860,7 @@
 			(uuid "c41e30df-eccf-428b-be7a-b079af7750ca")
 		)
 		(pad "5" thru_hole oval
-			(at 0 5.08)
+			(at 0 5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4876,7 +4876,7 @@
 			(uuid "4c34c824-91a6-424c-ba68-1f462eb39af6")
 		)
 		(pad "6" thru_hole oval
-			(at 2.54 5.08)
+			(at 2.54 5.08 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4892,7 +4892,7 @@
 			(uuid "e14a0bbf-8634-4eb3-8ba8-ec75a45f45c2")
 		)
 		(pad "7" thru_hole oval
-			(at 0 7.62)
+			(at 0 7.62 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4908,7 +4908,7 @@
 			(uuid "62f82e2e-c63a-4148-8518-a8cb031deb3d")
 		)
 		(pad "8" thru_hole oval
-			(at 2.54 7.62)
+			(at 2.54 7.62 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4924,7 +4924,7 @@
 			(uuid "ccd7a6d1-6ec9-4449-b1c0-7a11b936521d")
 		)
 		(pad "9" thru_hole oval
-			(at 0 10.16)
+			(at 0 10.16 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4940,7 +4940,7 @@
 			(uuid "b32a5617-c897-4ce3-b9f3-f13953f9ed27")
 		)
 		(pad "10" thru_hole oval
-			(at 2.54 10.16)
+			(at 2.54 10.16 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4956,7 +4956,7 @@
 			(uuid "daf81ee9-2841-4064-9d35-e1fd594e4575")
 		)
 		(pad "11" thru_hole oval
-			(at 0 12.7)
+			(at 0 12.7 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4972,7 +4972,7 @@
 			(uuid "49750c27-c9ac-4c4b-869e-791c83a1bf24")
 		)
 		(pad "12" thru_hole oval
-			(at 2.54 12.7)
+			(at 2.54 12.7 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -4988,7 +4988,7 @@
 			(uuid "43d56106-7e7f-4a2c-bc20-59a5c9e8afd5")
 		)
 		(pad "13" thru_hole oval
-			(at 0 15.24)
+			(at 0 15.24 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -5004,7 +5004,7 @@
 			(uuid "20e3f13b-a5b7-4796-8d01-8cab3d005d9d")
 		)
 		(pad "14" thru_hole oval
-			(at 2.54 15.24)
+			(at 2.54 15.24 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -5020,7 +5020,7 @@
 			(uuid "51c11f72-5ce5-442d-b533-a5dad7e989b3")
 		)
 		(pad "15" thru_hole oval
-			(at 0 17.78)
+			(at 0 17.78 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -5036,7 +5036,7 @@
 			(uuid "d1301f73-c310-45d1-b656-9b659f2b8f4f")
 		)
 		(pad "16" thru_hole oval
-			(at 2.54 17.78)
+			(at 2.54 17.78 90)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -5066,7 +5066,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "22cb15dc-5a78-46d6-85a1-bf01c2614b43")
-		(at 117.2635 116.535 -90)
+		(at 121.433093 116.069997 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D35"
@@ -5377,7 +5377,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "22f36bc9-2fc1-4a8f-8877-23a30b85e278")
-		(at 117.2635 78.285 90)
+		(at 121.433093 78.129999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D44"
@@ -5688,7 +5688,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "238b2922-dbfe-4df0-b4d7-a87302adbc8b")
-		(at 53.5 192)
+		(at 92.25 152)
 		(descr "Mounting Hole 3.2mm, M3, DIN965")
 		(tags "mounting hole 3.2mm m3 din965")
 		(property "Reference" "H4"
@@ -5808,7 +5808,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "238d9402-52cb-4cb7-923b-aabd13e0f54e")
-		(at 78.75 65.5 180)
+		(at 79.688281 65.5 180)
 		(property "Reference" "SW1"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -5959,7 +5959,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "23ba77f7-58b2-4e9c-8c75-376f4f33cd6d")
-		(at 83.2635 65.535 -90)
+		(at 84.201781 65.535 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D1"
@@ -6270,7 +6270,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "243a8624-8de0-4dc9-a6d6-2ec7afb1a253")
-		(at 267.35 19.75)
+		(at 176.25 -15.25)
 		(descr "Mounting Hole 3.2mm, M3, DIN965")
 		(tags "mounting hole 3.2mm m3 din965")
 		(property "Reference" "H2"
@@ -6526,7 +6526,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "28a0c911-1bf8-4153-bd5e-fd33fbc00fdd")
-		(at 66.2635 112.285 90)
+		(at 65.586125 111.819997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D49"
@@ -6837,7 +6837,7 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "29a84d2f-e655-4f78-b798-67048f78b01f")
-		(at 158.861052 335.342978)
+		(at 376.517198 189.72)
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C14"
@@ -8585,7 +8585,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "2ddd2b7f-2674-4305-9896-d14e9e1f6f92")
-		(at -187.44 227.39)
+		(at 65 184)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R61"
@@ -8798,7 +8798,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "2e950b61-5375-4fa6-9329-22612a7b2a32")
-		(at 78.75 99.5 180)
+		(at 79.688281 99.189998 180)
 		(property "Reference" "SW10"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -8949,7 +8949,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "2eb8751a-afa5-4c46-b880-ae37fdf708d9")
-		(at 95.75 82.5 180)
+		(at 98.303937 82.344999 180)
 		(property "Reference" "SW6"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -9100,7 +9100,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "2f7cc796-0425-4861-8f96-0d4435a2bf82")
-		(at 66.2635 82.535 -90)
+		(at 65.586125 82.379999 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D7"
@@ -9411,7 +9411,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "31be58bb-d57e-4064-8afd-8c9d6cbf939e")
-		(at 66.2635 66.285 -90)
+		(at 65.586125 65.535 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D70"
@@ -9722,7 +9722,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "32ec0655-fe73-44e4-a101-b2accd44ad21")
-		(at 223.486354 286.782978)
+		(at 324.647563 65.946876)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R35"
@@ -10313,7 +10313,7 @@
 	(footprint "Package_TO_SOT_THT:TO-92_Inline"
 		(layer "F.Cu")
 		(uuid "38c9f641-0d4f-40d9-919d-3c2edf3cf6e0")
-		(at 354.8925 136.53 180)
+		(at 362.480063 74.241876 180)
 		(descr "TO-92 leads in-line, narrow, oval pads, drill 0.75mm (see NXP sot054_po.pdf)")
 		(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 		(property "Reference" "Q1"
@@ -10558,7 +10558,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "39761243-1108-48d1-abfc-1bcc6d58798f")
-		(at -187.44 220.81)
+		(at 65 177.42)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R59"
@@ -10771,7 +10771,7 @@
 	(footprint "Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "3ce06daf-7667-41c3-9316-363a2d8c4f82")
-		(at 170.121354 317.592978)
+		(at 387.7775 171.97)
 		(descr "Through hole IDC box header, 2x08, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x08 2.54mm double row")
 		(property "Reference" "J11"
@@ -11443,7 +11443,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "3e847868-aef2-4918-8420-0afa21e4265e")
-		(at 179.306354 323.737978)
+		(at 396.9625 178.115)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q16"
@@ -11707,7 +11707,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "46290e52-a399-46f1-a9c9-66fc39638118")
-		(at 66.2635 70.535 90)
+		(at 65.586125 69.785 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D56"
@@ -12018,7 +12018,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "47ef78a8-fad5-4ab8-a0e1-c029aa12c7d9")
-		(at 66.2635 95.285 90)
+		(at 65.586125 94.974998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D45"
@@ -12329,7 +12329,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "48d4a5e8-5e87-470f-b0c0-f778fc7c08c3")
-		(at 121.5 81.225 -90)
+		(at 125.669593 81.069999 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D14"
@@ -12568,7 +12568,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "49036eab-da46-4e2b-983b-a0ef48a7b847")
-		(at 104.5 81.225 -90)
+		(at 107.053937 81.069999 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D12"
@@ -12807,7 +12807,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "4b982ebc-42bd-49aa-872f-5fb57cbacac6")
-		(at 66.2635 86.785 90)
+		(at 65.586125 86.629999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D60"
@@ -13118,7 +13118,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "4e2914c8-1dee-491d-a7e2-c8b7427a0935")
-		(at 66.2635 99.535 -90)
+		(at 65.586125 99.224998 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D15"
@@ -13429,7 +13429,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "4e6810c5-67bf-4700-b04f-c12a8ece82bf")
-		(at 66.2635 116.535 -90)
+		(at 65.586125 116.069997 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D28"
@@ -13740,7 +13740,7 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "4fbe5294-417c-4c35-8d80-1b01e6187747")
-		(at 189.676354 313.792978)
+		(at 402.645063 94.836876)
 		(descr "Through hole straight socket strip, 2x08, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 2x08 2.54mm double row")
 		(property "Reference" "J7"
@@ -14261,7 +14261,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "536f03b0-8bb7-4ccc-a68b-d2b586e23647")
-		(at 61.75 99.5 180)
+		(at 61.072625 99.189998 180)
 		(property "Reference" "SW9"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -14412,7 +14412,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "54c320a6-fb86-425c-8d7c-b0fdcaa9ea53")
-		(at 401.4575 111.5475 90)
+		(at 409.045063 49.259376 90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R19"
@@ -14625,7 +14625,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "54cdfae2-fdc5-4c25-9321-e83f8fae512f")
-		(at 179.836354 319.692978)
+		(at 397.4925 174.07)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R51"
@@ -14838,7 +14838,7 @@
 	(footprint "Capacitor_SMD:CP_Elec_5x5.4"
 		(layer "F.Cu")
 		(uuid "54d71de3-00c3-4f35-8c7c-bd23094a2bb1")
-		(at -179.99 212.72)
+		(at 72.45 169.33)
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 5.0x5.4mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C3"
@@ -15282,7 +15282,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "571ad8b8-ba86-475f-b272-bdf082f36304")
-		(at 83.2635 116.535 -90)
+		(at 84.201781 116.069997 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D31"
@@ -15593,7 +15593,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "5a450d61-f975-470f-a6cf-7b3f9b4806ee")
-		(at 78.75 116.5 180)
+		(at 79.688281 116.034997 180)
 		(property "Reference" "SW14"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -15744,7 +15744,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "5be5911f-bfc3-45ac-95b4-2346681986ca")
-		(at 100.2635 69.785 90)
+		(at 102.817437 69.785 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D58"
@@ -16055,7 +16055,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "5c5e9f38-a722-4c9f-8b28-f763e56c526a")
-		(at 83.2635 99.535 -90)
+		(at 84.201781 99.224998 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D20"
@@ -16366,7 +16366,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "5c98c50b-215a-401c-9e77-6a5ea54ced6e")
-		(at 112.75 82.5 180)
+		(at 116.919593 82.344999 180)
 		(property "Reference" "SW8"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -16517,7 +16517,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "5fea27bc-5137-4bf3-bafa-77ca4ed6bae3")
-		(at 121.5 65.75 -90)
+		(at 121.433093 65.535 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D5"
@@ -16828,7 +16828,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "60a7620f-ead6-4da2-b0a7-ea9c084f9c98")
-		(at 87.5 98.225 -90)
+		(at 88.438281 97.914998 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D21"
@@ -17067,7 +17067,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "62096a6b-88d2-4f21-b86c-ae70bed38633")
-		(at 117.2635 86.785 90)
+		(at 121.433093 86.629999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D63"
@@ -17378,7 +17378,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "6231bd4d-d822-4d28-bf96-fa9550ea637f")
-		(at 87.5 115.225 -90)
+		(at 88.438281 114.759997 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D32"
@@ -17617,7 +17617,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "63945ea4-7516-49a2-8f09-9effd7346da8")
-		(at 117.2635 99.535 -90)
+		(at 121.433093 99.224998 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D25"
@@ -17928,7 +17928,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "647a1530-6b9d-4a38-afc5-7d7aa11bafe3")
-		(at 112.75 116.5 180)
+		(at 116.919593 116.034997 180)
 		(property "Reference" "SW16"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -18079,7 +18079,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "648fc1e0-12df-4bb7-b5f5-02d5f76e12f9")
-		(at 104.5 115.225 -90)
+		(at 107.053937 114.759997 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D34"
@@ -18318,7 +18318,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "65c25be1-fb8f-4bd5-aac1-a3f43ce7b43a")
-		(at 83.2635 86.785 90)
+		(at 84.201781 86.629999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D61"
@@ -18629,7 +18629,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "678e31f7-88a0-443f-9791-9098f403ab6e")
-		(at 117.2635 103.785 90)
+		(at 121.433093 103.474998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D67"
@@ -18940,7 +18940,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "6ab856a9-b22e-42d4-a26d-26b48b0c849d")
-		(at 201.436354 313.792978)
+		(at 92.46 126.42)
 		(descr "Through hole straight pin header, 2x08, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x08 2.54mm double row")
 		(property "Reference" "J6"
@@ -19461,7 +19461,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "6c7aa45a-be6f-4b36-b57c-182dc6d9abc5")
-		(at 255.9 192.1)
+		(at 214.806146 -15.522978)
 		(descr "Mounting Hole 3.2mm, M3, DIN965")
 		(tags "mounting hole 3.2mm m3 din965")
 		(property "Reference" "H3"
@@ -19581,7 +19581,7 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "6d0957cc-97b4-480c-acde-6dcd9d02ff56")
-		(at 158.861052 325.792978)
+		(at 376.517198 180.17)
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C13"
@@ -21329,7 +21329,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "6d5b3052-12bc-496d-8bac-20fba7cce601")
-		(at 100.2635 103.785 90)
+		(at 102.817437 103.474998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D66"
@@ -21640,7 +21640,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "70ab2ba8-6bc4-4184-bb4f-57ebf3c58642")
-		(at 104.5 98.225 -90)
+		(at 107.053937 97.914998 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D24"
@@ -21879,7 +21879,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "70f5b208-a6ad-455d-bc4c-a2e8ed8e98e3")
-		(at -187.44 224.1)
+		(at 65 180.71)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R60"
@@ -22092,7 +22092,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "7181401d-52e3-4fa6-97ea-8a620e6bac57")
-		(at 121.5 61.5 90)
+		(at 121.433093 61.285 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D40"
@@ -22403,7 +22403,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "731645a5-e74a-473a-aec8-5bc9d8c2c343")
-		(at 100.2635 116.535 -90)
+		(at 102.817437 116.069997 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D33"
@@ -22714,7 +22714,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "743167f6-ec5a-44cf-b160-86e94ca0a4f8")
-		(at 70.5 98.225 -90)
+		(at 69.822625 97.914998 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D17"
@@ -22953,7 +22953,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "76a177e8-4dee-4c44-aa06-9cee5d10cfd4")
-		(at 121.5 70 90)
+		(at 121.433093 69.785 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D59"
@@ -23264,7 +23264,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "76b1a241-1896-4c71-8800-eb4cf99bfa09")
-		(at 179.306354 328.362978)
+		(at 396.9625 182.74)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q26"
@@ -23528,7 +23528,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "781fbb77-2ae6-417c-bace-8f874f1663dc")
-		(at 66.2635 62.035 90)
+		(at 65.586125 61.285 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D37"
@@ -23839,7 +23839,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "78fa0765-b3c5-437e-bd76-dc4962e1a2a3")
-		(at -187.44 233.97)
+		(at 65 190.58)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R63"
@@ -24052,7 +24052,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm_Socket"
 		(layer "F.Cu")
 		(uuid "79004d20-6ebb-4e29-adce-3f7eaa431a2f")
-		(at 398.9875 116.5225 -90)
+		(at 406.575063 54.234376 -90)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U1"
@@ -24752,7 +24752,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "7d00cb3d-8690-4463-833a-3a3e4db5e3c5")
-		(at -192.86 230.195)
+		(at 59.58 186.805)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q24"
@@ -25016,7 +25016,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "7d22545e-8649-4f6e-8dc3-cbc51010d540")
-		(at 95.75 116.5 180)
+		(at 98.303937 116.034997 180)
 		(property "Reference" "SW15"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -25167,7 +25167,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "7e0d2561-74c0-4417-b666-8faafd263d5b")
-		(at 87.5 81.225 -90)
+		(at 88.438281 81.069999 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D10"
@@ -25406,7 +25406,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "7f675ce5-4973-4d3b-9107-22b353bcaba2")
-		(at 383.6675 127.8675 90)
+		(at 391.255063 65.579376 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C5"
@@ -25617,7 +25617,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "88cefc06-9e91-4b56-afe4-275f2e968496")
-		(at 83.2635 103.785 90)
+		(at 84.201781 103.474998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D65"
@@ -25928,7 +25928,7 @@
 	(footprint "Capacitor_SMD:CP_Elec_5x5.4"
 		(layer "F.Cu")
 		(uuid "8b4426f4-b864-4522-8851-97c89991e2b9")
-		(at -179.99 219.57)
+		(at 72.45 176.18)
 		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 5.0x5.4mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C4"
@@ -26372,7 +26372,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "8d1aa01c-04da-4a5a-ad17-4edaef6e2592")
-		(at 117.2635 120.785 90)
+		(at 121.433093 120.319997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D72"
@@ -26683,7 +26683,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "9001a9e1-63f7-4b89-a749-0b86b76d4eed")
-		(at 179.525 192)
+		(at 138.431146 -15.622978)
 		(descr "Mounting Hole 3.2mm, M3, DIN965")
 		(tags "mounting hole 3.2mm m3 din965")
 		(property "Reference" "H1"
@@ -26803,7 +26803,7 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "9157e49d-2c92-49a2-be70-3f8c9e0d4c20")
-		(at 196.826354 313.792978)
+		(at 409.795063 94.836876)
 		(descr "Through hole straight socket strip, 2x08, 2.54mm pitch, double cols (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 2x08 2.54mm double row")
 		(property "Reference" "J16"
@@ -27324,7 +27324,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "94985b5e-cbab-45b2-aa3e-80c9301d995a")
-		(at 100.2635 82.535 -90)
+		(at 102.817437 82.379999 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D11"
@@ -27635,7 +27635,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "95ff48ba-3da5-4241-abbb-9e93472b0bbe")
-		(at 147.35 19.75)
+		(at 167.5 -15.25)
 		(descr "Mounting Hole 3.2mm, M3, DIN965")
 		(tags "mounting hole 3.2mm m3 din965")
 		(property "Reference" "H7"
@@ -27755,7 +27755,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "98ed7843-fee6-48ca-b2be-e28fb5a71924")
-		(at -192.86 211.695)
+		(at 59.58 168.305)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q20"
@@ -28019,7 +28019,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9a83cb3e-6ce5-4b4e-b663-c6a9c5caa6eb")
-		(at -187.44 230.68)
+		(at 65 187.29)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R62"
@@ -28232,7 +28232,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "9b622f60-903f-4b6b-bac4-01dccdd7cbb4")
-		(at 95.75 65.5 180)
+		(at 98.303937 65.5 180)
 		(property "Reference" "SW2"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -28383,7 +28383,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9c20046a-d1da-4588-8f7d-24a2f5f8b49c")
-		(at 349.5425 134.58 90)
+		(at 357.130063 72.291876 90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R17"
@@ -28972,7 +28972,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "9ea9c6d0-5979-49e2-975a-20ece4ac1e61")
-		(at 223.486354 283.492978)
+		(at 324.647563 62.656876)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R31"
@@ -29185,7 +29185,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a08cab67-8028-412b-b837-509df68435ce")
-		(at 179.836354 313.112978)
+		(at 397.4925 167.49)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R43"
@@ -29398,7 +29398,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a1c09ae3-5ad4-4a04-9dca-522e704dc6b7")
-		(at 435.375 115.18)
+		(at 442.962563 52.891876)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C7"
@@ -29609,7 +29609,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "a442e8e0-e54e-4541-b4a1-5e741225cc89")
-		(at 66.2635 78.285 90)
+		(at 65.586125 78.129999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D41"
@@ -29920,7 +29920,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "a489fa0c-3cc1-423a-91be-b1b42ccdd2c0")
-		(at 83.2635 112.285 90)
+		(at 84.201781 111.819997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D50"
@@ -30231,7 +30231,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "a4ffd84c-5923-42b8-8a80-ee0cce33bac6")
-		(at 100.2635 112.285 90)
+		(at 102.817437 111.819997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D51"
@@ -30542,7 +30542,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "a7cdde68-64a4-4d55-a3a5-37d02ab3571f")
-		(at 167.901354 343.192978)
+		(at 385.5575 197.57)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D16"
@@ -30853,7 +30853,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "aa94c2f1-88a1-4127-ac4c-27bdd2e8f4d9")
-		(at 70.5 64.975 -90)
+		(at 69.822625 64.225 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D22"
@@ -31092,7 +31092,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "ab9de0f8-bc69-4ae4-8fe9-afeac1551179")
-		(at 83.2635 120.785 90)
+		(at 84.201781 120.319997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D69"
@@ -31403,7 +31403,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "abd6a0ce-65f0-44fe-8a0d-cf2089c84a73")
-		(at 100.2635 95.285 90)
+		(at 102.817437 94.974998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D47"
@@ -31714,7 +31714,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "ad5df96e-8726-4ae5-8462-482d59d53cd9")
-		(at 83.2635 82.535 -90)
+		(at 84.201781 82.379999 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D9"
@@ -32025,7 +32025,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "ae40593a-f3b7-41e2-bda7-d51880bc642d")
-		(at 100.2635 99.535 -90)
+		(at 102.817437 99.224998 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D23"
@@ -32336,7 +32336,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "afe58b70-8f5d-49e3-a162-0214114827a6")
-		(at -187.44 217.52)
+		(at 65 174.13)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R58"
@@ -32549,7 +32549,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "b03a0146-e204-4707-bfb2-b761dc920a11")
-		(at 83.2635 78.285 90)
+		(at 84.201781 78.129999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D42"
@@ -32860,7 +32860,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b0e22e62-f45e-4245-b424-038b113230f2")
-		(at 346.4125 86.53 90)
+		(at 354.000063 24.241876 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C6"
@@ -33071,7 +33071,7 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "b33eee51-81d3-486f-a374-6306d038b1f3")
-		(at 158.861052 344.892978)
+		(at 376.517198 199.27)
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C15"
@@ -34819,7 +34819,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "b58ac54a-7d60-4e9f-8f2b-369a3873f5ee")
-		(at -192.86 220.945)
+		(at 59.58 177.555)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q22"
@@ -35083,7 +35083,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "b61250f2-1e8f-4ae2-a031-aa64f3d99ae3")
-		(at 66.2635 103.785 90)
+		(at 65.586125 103.474998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D64"
@@ -35394,7 +35394,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "b87e6da1-27f5-4695-90a9-98c567b8ce11")
-		(at 179.836354 316.402978)
+		(at 397.4925 170.78)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R47"
@@ -35607,7 +35607,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "b96faddf-f80a-47a5-b6fc-d57f154bf330")
-		(at 117.2635 112.285 90)
+		(at 121.433093 111.819997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D55"
@@ -35918,7 +35918,7 @@
 	(footprint "Custom:RotarySwitch_2P6T"
 		(layer "F.Cu")
 		(uuid "ba624b11-8a5c-4254-a925-5ee625a4acdf")
-		(at 296.926857 210.157826)
+		(at 329.94068 33.578999)
 		(property "Reference" "SW20"
 			(at -0.123131 -13.208 0)
 			(unlocked yes)
@@ -36295,7 +36295,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "bd95c7a6-6a02-48cb-ba51-fec7c5afb279")
-		(at 121.5 98.225 -90)
+		(at 125.669593 97.914998 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D27"
@@ -36534,7 +36534,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "c19a1bd6-9e74-4b62-9810-d2e4a69d747b")
-		(at 104.5 64.225 -90)
+		(at 107.053937 64.225 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D4"
@@ -36773,7 +36773,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "c361a2f4-2626-46a0-89d3-2d096438aebf")
-		(at 117.2635 82.535 -90)
+		(at 121.433093 82.379999 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D13"
@@ -37084,7 +37084,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "c5bf27f8-211d-45f1-99fd-42a8e5021676")
-		(at 116.9865 65.715 180)
+		(at 116.919593 65.5 180)
 		(property "Reference" "SW3"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -37235,7 +37235,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "c8687122-2f41-49d2-a344-a38df558dbe4")
-		(at 228.906354 284.247978)
+		(at 330.067563 63.411876)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q8"
@@ -37499,7 +37499,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "ca66c05c-478b-4229-856e-a2d512fce806")
-		(at 83.2635 69.785 90)
+		(at 84.201781 69.785 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D57"
@@ -37810,7 +37810,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm_Socket"
 		(layer "F.Cu")
 		(uuid "cb769fc5-4172-465d-bd67-31679390feb1")
-		(at 349.2175 93.325 90)
+		(at 356.805063 31.036876 90)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62 mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U3"
@@ -38390,7 +38390,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "cc0ff57a-ad74-4274-9b3f-23f8aa909475")
-		(at -187.44 210.94)
+		(at 65 167.55)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R56"
@@ -38603,7 +38603,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "cce69b8e-ecdd-4c0d-a564-cd1667b8d50e")
-		(at 100.2635 86.785 90)
+		(at 102.817437 86.629999 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D62"
@@ -38914,7 +38914,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_DIN965_Pad"
 		(layer "F.Cu")
 		(uuid "ce5e5ecb-1189-4493-9dc0-20b633ee41f4")
-		(at 141.25 19.75)
+		(at 128.5 56.25)
 		(descr "Mounting Hole 3.2mm, M3, DIN965")
 		(tags "mounting hole 3.2mm m3 din965")
 		(property "Reference" "H6"
@@ -39034,7 +39034,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "d103cd1f-418a-4f83-8bca-e62ea8e2ed5e")
-		(at 70.5 81.225 -90)
+		(at 69.822625 81.069999 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D8"
@@ -39273,7 +39273,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "d4292629-075c-4480-b2d1-03ea855bc746")
-		(at 78.75 82.5 180)
+		(at 79.688281 82.344999 180)
 		(property "Reference" "SW5"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -39424,7 +39424,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "d6feed1f-b2a9-4021-b524-acf14e6b9b90")
-		(at 61.75 66.25 180)
+		(at 61.072625 65.5 180)
 		(property "Reference" "SW18"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -39575,7 +39575,7 @@
 	(footprint "Custom:MiniToggleSwitch1M_SW_SPDT_ON_ON_12.7mm"
 		(layer "F.Cu")
 		(uuid "d89083cc-0126-4928-a19f-5e2a6d72f2da")
-		(at 95.75 99.5 180)
+		(at 98.303937 99.189998 180)
 		(property "Reference" "SW11"
 			(at 4.25 0.25 90)
 			(unlocked yes)
@@ -39726,7 +39726,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "da1418ef-7ec3-411e-b63d-01c4d4dbee28")
-		(at 70.5 115.225 -90)
+		(at 69.822625 114.759997 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D29"
@@ -39965,7 +39965,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "da4753b3-a99e-4bcf-bb38-d828f20cd7a2")
-		(at 66.2635 120.785 90)
+		(at 65.586125 120.319997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D68"
@@ -40276,7 +40276,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "e35416ab-8341-4b2a-ba42-bc11b462aa09")
-		(at 125.7365 64.44 -90)
+		(at 125.669593 64.225 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D6"
@@ -40515,7 +40515,7 @@
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
 		(uuid "e5c13378-3812-40f6-9ac7-2e6bb5f0d3ab")
-		(at 87.5 64.225 -90)
+		(at 88.438281 64.225 -90)
 		(descr "LED, diameter 5.0mm, 2 pins, http://cdn-reichelt.de/documents/datenblatt/A500/LL-504BC2E-009.pdf, generated by kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D2"
@@ -40754,7 +40754,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "e79d0e11-5629-4305-bbf5-3f9ad573a526")
-		(at 100.2635 65.535 -90)
+		(at 102.817437 65.535 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D3"
@@ -41185,7 +41185,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "eb2edcbe-c914-4d8d-be8e-27637a8cc5a7")
-		(at -192.86 216.32)
+		(at 59.58 172.93)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q21"
@@ -41449,7 +41449,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "ec239ee7-2f97-4e9e-9715-e514fd27711a")
-		(at 117.2635 95.285 90)
+		(at 121.433093 94.974998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D48"
@@ -41760,7 +41760,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "f044dede-03c4-4e9e-9c2f-c3179a3b56fc")
-		(at 100.2635 120.785 90)
+		(at 102.817437 120.319997 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D71"
@@ -42071,7 +42071,7 @@
 	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "f889ea4a-36be-4340-9b0f-eb36240d4d04")
-		(at 158.861052 316.242978)
+		(at 376.517198 170.62)
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, , diameter=8mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm  diameter 8mm Electrolytic Capacitor")
 		(property "Reference" "C12"
@@ -43819,7 +43819,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "f982a888-a0f6-442c-a554-bd97ac509103")
-		(at 83.2635 61.285 90)
+		(at 84.201781 61.285 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D38"
@@ -44130,7 +44130,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "fd5164e3-eba9-43fd-b014-be2bdfef768b")
-		(at -192.86 234.82)
+		(at 59.58 191.43)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q25"
@@ -44394,7 +44394,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "F.Cu")
 		(uuid "fdb5d8bf-24bf-48d4-89db-346ef9978a79")
-		(at 83.2635 95.285 90)
+		(at 84.201781 94.974998 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D46"
@@ -45055,11 +45055,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "05f97040-5a6c-427e-bedc-3dc816f619ab")
-		(at 70.75 70)
+		(at 71.25 69.069998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R53"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "c6f83792-2042-425b-bca7-a3947b073c2f")
 			(effects
@@ -45274,11 +45274,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "0f98d838-5aaa-485c-9b3e-6a5d1ed65b71")
-		(at 87.75 86.25)
+		(at 89.865656 85.914997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R28"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "fab5fd78-4485-44b9-969c-1560d6dc83f1")
 			(effects
@@ -45493,7 +45493,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "19fe9ae0-8b7e-46e7-a25e-8b3fb9265770")
-		(at 86.076 77.785)
+		(at 87.014281 77.629999)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q6"
@@ -45763,11 +45763,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "1b4cdca2-4532-4e4d-bc25-b7a08ca21f9d")
-		(at 87.75 69.25)
+		(at 89.865656 69.069998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R12"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "09465301-6bb1-4669-9c13-599c25060cb9")
 			(effects
@@ -45982,7 +45982,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "22d32f2e-d83c-4895-8d7d-3a93f316c4d2")
-		(at 69.076 61.535)
+		(at 68.398625 60.785)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q27"
@@ -46252,7 +46252,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "2cd4605c-fc82-4d3a-b09f-5f972717bdcb")
-		(at 120.076 77.785)
+		(at 124.245593 77.629999)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q9"
@@ -46736,7 +46736,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "36a5b459-21f7-460f-94ab-2ffe9a9c191e")
-		(at 103.076 77.785)
+		(at 105.629937 77.629999)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q7"
@@ -47648,7 +47648,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "4718d849-3012-4ef8-81bc-28a204d02dc5")
-		(at 66.5135 66.285)
+		(at 65.836125 65.535)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
@@ -47867,7 +47867,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "47ab6346-9350-4ee3-8ba3-3ed65de2516d")
-		(at 121.75 65.75)
+		(at 121.683093 65.535)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R23"
@@ -48619,7 +48619,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "4bca56a8-46ef-41aa-b3d6-c0982306d985")
-		(at 86.076 60.785)
+		(at 87.014281 60.785)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
@@ -48889,7 +48889,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "4c21d2ce-9241-4925-bb3e-804dad66cb7f")
-		(at 120.076 94.785)
+		(at 124.245593 94.474998)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q14"
@@ -49159,7 +49159,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "4cbd3471-4e9a-4f49-9572-a3e22f4dd197")
-		(at 103.076 60.785)
+		(at 105.629937 60.785)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q3"
@@ -49429,7 +49429,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "50e844ff-cb42-4341-abe5-5ab9db454907")
-		(at 69.076 94.785)
+		(at 68.398625 94.474998)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q10"
@@ -49699,7 +49699,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "5358bfda-6991-4bcc-a670-2ca84dbdc337")
-		(at 83.5135 116.535)
+		(at 84.451781 116.069997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R48"
@@ -50237,11 +50237,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "5ce2784d-b469-4116-ad9e-f9d59c384c81")
-		(at 104.75 86.25)
+		(at 108.481312 85.914997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R30"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "c27581c4-1b56-4ac5-b52e-aea3292c4922")
 			(effects
@@ -50670,7 +50670,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "5e6066ed-9406-414c-87a7-2622adf1d42d")
-		(at 117.5135 116.535)
+		(at 121.683093 116.069997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R54"
@@ -51422,7 +51422,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "666d403d-4c1c-4318-9b23-b002ae2c7602")
-		(at 83.5135 65.535)
+		(at 84.451781 65.535)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R11"
@@ -52069,7 +52069,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "6b2e5124-539e-4307-9246-8d838bcfbcb1")
-		(at 117.5135 82.535)
+		(at 121.683093 82.379999)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R32"
@@ -52288,7 +52288,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "6b8b3c12-abf9-44f5-b8c9-ed90ec2324d6")
-		(at 100.5135 65.535)
+		(at 103.067437 65.535)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R21"
@@ -52507,7 +52507,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "706db88f-9aa4-41ee-92a6-e555ada45f9a")
-		(at 86.076 111.785)
+		(at 87.014281 111.319997)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q17"
@@ -52777,7 +52777,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "7611611b-eb48-4f4d-9958-ea485d5f066a")
-		(at 132.25 175 -90)
+		(at 122.725 135.32 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
@@ -52991,7 +52991,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "764bab9c-2161-4b78-b509-e0596a3a6e71")
-		(at 100.5135 99.535)
+		(at 103.067437 99.224998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R40"
@@ -53210,7 +53210,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "78e87f00-a70c-436f-91ef-a86a8550c990")
-		(at 69.076 111.785)
+		(at 68.398625 111.319997)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q15"
@@ -53480,11 +53480,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "7b2226f5-7fdf-4878-bb79-f005cd8b3f4f")
-		(at 70.75 86.25)
+		(at 71.25 85.914997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R26"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "96f28925-edaf-441b-93d3-860d8c724518")
 			(effects
@@ -53699,7 +53699,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "7d00a58c-765f-4c59-b4f2-064c8dfe051b")
-		(at 117.5135 99.535)
+		(at 121.683093 99.224998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R42"
@@ -53918,11 +53918,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "7ee98763-a0f0-43fb-99af-6464fdac14dc")
-		(at 70.75 103.25)
+		(at 71.25 102.759996)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R36"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "b67033f6-ba0e-4afc-bf38-e0054ce3d5de")
 			(effects
@@ -54137,7 +54137,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "8591a236-36e5-4952-ad16-b0933d686f8b")
-		(at 83.5135 82.535)
+		(at 84.451781 82.379999)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R27"
@@ -54356,7 +54356,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "87dc1bda-4551-44b5-941a-01bd51e43c88")
-		(at 137.825 166.675 -90)
+		(at 128.3 126.995 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R8"
@@ -54575,11 +54575,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "918314a2-b970-4124-bf71-4bfb03adf482")
-		(at 125.9865 69.465)
+		(at 127.096968 69.069998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R24"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "9b26fc69-1a47-4fd4-8e04-0c65de230ad9")
 			(effects
@@ -54794,7 +54794,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "959a44c6-a873-4938-9c16-a9171b96fc1c")
-		(at 83.5135 99.535)
+		(at 84.451781 99.224998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R37"
@@ -55013,7 +55013,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "9687a165-9aca-458c-bd1e-a29950a2035e")
-		(at 66.5135 116.535)
+		(at 65.836125 116.069997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R45"
@@ -55232,11 +55232,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "9932c701-e25e-4dd3-9099-20ed41fa1380")
-		(at 104.75 120.25)
+		(at 108.481312 119.604995)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R52"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "26b31797-213b-4b5b-b038-1b4f51da4f8e")
 			(effects
@@ -55451,11 +55451,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "9c2d16c6-923e-4652-9074-2a90b71f3060")
-		(at 70.75 120.25)
+		(at 71.25 119.604995)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R46"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "5163d52f-5af3-4459-88ac-401bc2d7b1bb")
 			(effects
@@ -55670,11 +55670,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "a0709c09-7086-4f68-8352-8af7f9b16a24")
-		(at 87.75 120.25)
+		(at 89.865656 119.604995)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R49"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "faba4d28-c1fb-453f-8ac4-ea34a45d196a")
 			(effects
@@ -55889,7 +55889,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "a9a2d012-6e85-4d03-9d2b-208624ba46fc")
-		(at 103.076 111.785)
+		(at 105.629937 111.319997)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q18"
@@ -56159,7 +56159,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "ac31f4b6-8012-4032-abc8-3b91c802c4ab")
-		(at 86.076 94.785)
+		(at 87.014281 94.474998)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q11"
@@ -56429,11 +56429,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "b01b73e8-0ef1-4298-abec-a8d522b65d5e")
-		(at 121.75 120.25)
+		(at 127.096968 119.604995)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R55"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "2145116b-69ff-4bed-9a1f-86a7d5ef60c2")
 			(effects
@@ -56648,7 +56648,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "b2a891ca-d7a8-484c-b595-ac86964003e0")
-		(at 352.3925 128.95 -90)
+		(at 359.980063 66.661876 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R18"
@@ -56867,7 +56867,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "b7f51a9b-fdfb-4db7-a5fe-00c1b0485a07")
-		(at 100.5135 116.535)
+		(at 103.067437 116.069997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R50"
@@ -57086,7 +57086,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "ba90a390-5a2c-49ca-95a4-8919d2cda3d5")
-		(at 66.5135 99.535)
+		(at 65.836125 99.224998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R34"
@@ -57305,7 +57305,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "bf5324ea-dfda-4f30-b986-d02bfd5d3218")
-		(at 148.85 166.775 -90)
+		(at 128.225 143.095 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R10"
@@ -57524,11 +57524,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "c64030de-c6ec-4d65-84b8-45c8bd36951f")
-		(at 121.75 103.25)
+		(at 127.096968 102.759996)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R44"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "3f23a41f-aecc-4b13-843f-087ab539e1bc")
 			(effects
@@ -57743,7 +57743,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "c7856e5d-0a60-41c1-90dc-bb1c4f724075")
-		(at 69.076 77.785)
+		(at 68.398625 77.629999)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q5"
@@ -58013,7 +58013,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "ca27663c-b15a-49dd-a63e-86610321cb8a")
-		(at 66.5135 82.535)
+		(at 65.836125 82.379999)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R25"
@@ -58232,11 +58232,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "ca492ba5-f54f-4341-861b-25d13877856d")
-		(at 87.75 103.25)
+		(at 89.865656 102.759996)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R38"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "3a98c258-62f0-45f8-b267-37e7a713fdd6")
 			(effects
@@ -58451,7 +58451,7 @@
 	(footprint "Diode_SMD:D_SOD-323_HandSoldering"
 		(layer "B.Cu")
 		(uuid "cb358706-753d-44d7-97f7-2b5cbbe95ad8")
-		(at 361.7425 117.03)
+		(at 369.330063 54.741876)
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D54"
@@ -58770,7 +58770,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "d040823e-dd00-4877-9298-939a8c8d41c4")
-		(at 143.375 174.975 -90)
+		(at 122.75 151.295 -90)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R9"
@@ -58984,11 +58984,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "d2d5aab7-c89e-4492-b543-b67c7b06a2a0")
-		(at 121.75 86.25)
+		(at 127.096968 85.914997)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R33"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "5be84c61-6001-4934-821c-0b261490881f")
 			(effects
@@ -59631,11 +59631,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "dd085da5-5a9c-49da-8421-90186d4a1c04")
-		(at 104.75 103.25)
+		(at 108.481312 102.759996)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R41"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "1b199738-a0ec-4277-b774-c2c72b92d800")
 			(effects
@@ -59850,7 +59850,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "e6c8d3ab-5e50-4f8e-b54c-442c3de9ed2c")
-		(at 120.076 111.785)
+		(at 124.245593 111.319997)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q19"
@@ -60120,7 +60120,7 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "eb8768a0-a133-461c-985c-c155736d7d9d")
-		(at 100.5135 82.535)
+		(at 103.067437 82.379999)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R29"
@@ -60339,7 +60339,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "f9a7c983-9fff-49d5-82cd-5793094b9cd1")
-		(at 103.076 94.785)
+		(at 105.629937 94.474998)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q13"
@@ -60609,11 +60609,11 @@
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "fa328316-dc57-4d64-9cc0-4e1fac8df889")
-		(at 104.75 69.25)
+		(at 108.481312 69.069998)
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R22"
-			(at -0.035 2 0)
+			(at -4.072625 0.069998 0)
 			(layer "B.SilkS")
 			(uuid "4ff8392b-4108-4154-9beb-a0a537cfc26b")
 			(effects
@@ -61147,7 +61147,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23"
 		(layer "B.Cu")
 		(uuid "fea0f354-dce5-4978-af55-7933f8ab7937")
-		(at 124.3125 61)
+		(at 124.245593 60.785)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q4"
@@ -61415,8 +61415,8 @@
 		)
 	)
 	(gr_circle
-		(center 245.103955 321.262323)
-		(end 251.106507 321.262323)
+		(center 106.5 138.752552)
+		(end 112.502552 138.752552)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -61426,8 +61426,8 @@
 		(uuid "70f0ce9c-ec70-46b4-a4b6-a7fc46cf94b1")
 	)
 	(gr_line
-		(start 227.5 53.25)
-		(end 227.5 155.25)
+		(start 207.75 53.25)
+		(end 207.75 155.25)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -61447,7 +61447,7 @@
 	)
 	(gr_line
 		(start 55.25 53.25)
-		(end 227.5 53.25)
+		(end 207.75 53.25)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -61456,7 +61456,7 @@
 		(uuid "aa06662b-5ccc-436a-8d7f-cba07ed44410")
 	)
 	(gr_line
-		(start 227.5 155.25)
+		(start 207.75 155.25)
 		(end 55.25 155.25)
 		(stroke
 			(width 0.1)
@@ -61464,6 +61464,16 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "e55abd76-5442-4c2d-93e5-90b1937542ba")
+	)
+	(gr_line
+		(start 131.5 155.25)
+		(end 131.5 53.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "User.1")
+		(uuid "556ab16f-54e9-4054-ab88-523bd354540c")
 	)
 	(gr_text "[ Morse - Trigger Sequencer v1.1 ]"
 		(at 195.525 19.8 -0)
@@ -62944,11 +62954,11 @@
 		(layer "Dwgs.User")
 		(uuid "a0653781-65c1-4f8d-8df6-fb0d96d36066")
 		(pts
-			(xy 55.25 53.25) (xy 227.475 53.25)
+			(xy 55.25 53.25) (xy 207.75 53.25)
 		)
 		(height -23.3)
-		(gr_text "172.2250 mm"
-			(at 141.3625 28.8 0)
+		(gr_text "152.5000 mm"
+			(at 131.5 28.8 0)
 			(layer "Dwgs.User")
 			(uuid "a0653781-65c1-4f8d-8df6-fb0d96d36066")
 			(effects
@@ -62977,11 +62987,11 @@
 		(layer "Dwgs.User")
 		(uuid "c63c1b76-6152-46d2-ac3a-991ca194c0d1")
 		(pts
-			(xy 55.25 53.25) (xy 141.475 53.25)
+			(xy 55.25 53.25) (xy 131.5 53.25)
 		)
 		(height -13.55)
-		(gr_text "86.2250 mm"
-			(at 98.3625 38.55 0)
+		(gr_text "76.2500 mm"
+			(at 93.375 38.55 0)
 			(layer "Dwgs.User")
 			(uuid "c63c1b76-6152-46d2-ac3a-991ca194c0d1")
 			(effects
@@ -63038,28 +63048,60 @@
 			(extension_height 0.58642)
 			(extension_offset 0.5) keep_text_aligned)
 	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell7']"
-		(uuid "12fedd7d-6637-4c91-ad69-87474ec4b4eb")
-		(members "22f36bc9-2fc1-4a8f-8877-23a30b85e278" "2cd4605c-fc82-4d3a-b09f-5f972717bdcb"
-			"48d4a5e8-5e87-470f-b0c0-f778fc7c08c3" "5c98c50b-215a-401c-9e77-6a5ea54ced6e"
-			"62096a6b-88d2-4f21-b86c-ae70bed38633" "6b2e5124-539e-4307-9246-8d838bcfbcb1"
-			"c361a2f4-2626-46a0-89d3-2d096438aebf" "d2d5aab7-c89e-4492-b543-b67c7b06a2a0"
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell9']"
+		(uuid "07647d2f-c3f5-4043-950c-746fb90f9446")
+		(members "2e950b61-5375-4fa6-9329-22612a7b2a32" "5c5e9f38-a722-4c9f-8b28-f763e56c526a"
+			"60a7620f-ead6-4da2-b0a7-ea9c084f9c98" "88cefc06-9e91-4b56-afe4-275f2e968496"
+			"959a44c6-a873-4938-9c16-a9171b96fc1c" "ac31f4b6-8012-4032-abc8-3b91c802c4ab"
+			"ca492ba5-f54f-4341-861b-25d13877856d" "fdb5d8bf-24bf-48d4-89db-346ef9978a79"
 		)
 	)
 	(group "Replicated Group ['interface', 'switch_board', 'switch_cell13']"
-		(uuid "18497b87-8ab6-4e89-97ef-9ab811179084")
+		(uuid "1068a0d2-2168-4a01-8a3e-018ebb04234f")
 		(members "5358bfda-6991-4bcc-a670-2ca84dbdc337" "571ad8b8-ba86-475f-b272-bdf082f36304"
 			"5a450d61-f975-470f-a6cf-7b3f9b4806ee" "6231bd4d-d822-4d28-bf96-fa9550ea637f"
 			"706db88f-9aa4-41ee-92a6-e555ada45f9a" "a0709c09-7086-4f68-8352-8af7f9b16a24"
 			"a489fa0c-3cc1-423a-91be-b1b42ccdd2c0" "ab9de0f8-bc69-4ae4-8fe9-afeac1551179"
 		)
 	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell9']"
-		(uuid "199406c6-09f3-4445-bb7f-e942a352d100")
-		(members "2e950b61-5375-4fa6-9329-22612a7b2a32" "5c5e9f38-a722-4c9f-8b28-f763e56c526a"
-			"60a7620f-ead6-4da2-b0a7-ea9c084f9c98" "88cefc06-9e91-4b56-afe4-275f2e968496"
-			"959a44c6-a873-4938-9c16-a9171b96fc1c" "ac31f4b6-8012-4032-abc8-3b91c802c4ab"
-			"ca492ba5-f54f-4341-861b-25d13877856d" "fdb5d8bf-24bf-48d4-89db-346ef9978a79"
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell5']"
+		(uuid "11cc0475-5f51-4fe5-bc75-ccb3665cc43a")
+		(members "0f98d838-5aaa-485c-9b3e-6a5d1ed65b71" "19fe9ae0-8b7e-46e7-a25e-8b3fb9265770"
+			"65c25be1-fb8f-4bd5-aac1-a3f43ce7b43a" "7e0d2561-74c0-4417-b666-8faafd263d5b"
+			"8591a236-36e5-4952-ad16-b0933d686f8b" "ad5df96e-8726-4ae5-8462-482d59d53cd9"
+			"b03a0146-e204-4707-bfb2-b761dc920a11" "d4292629-075c-4480-b2d1-03ea855bc746"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell8']"
+		(uuid "141b8272-2941-474b-81a5-711851a277b9")
+		(members "47ef78a8-fad5-4ab8-a0e1-c029aa12c7d9" "4e2914c8-1dee-491d-a7e2-c8b7427a0935"
+			"50e844ff-cb42-4341-abe5-5ab9db454907" "536f03b0-8bb7-4ccc-a68b-d2b586e23647"
+			"743167f6-ec5a-44cf-b160-86e94ca0a4f8" "7ee98763-a0f0-43fb-99af-6464fdac14dc"
+			"b61250f2-1e8f-4ae2-a031-aa64f3d99ae3" "ba90a390-5a2c-49ca-95a4-8919d2cda3d5"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell10']"
+		(uuid "17bdd6e2-96a9-4621-ac15-a72d621c2dac")
+		(members "6d5b3052-12bc-496d-8bac-20fba7cce601" "70ab2ba8-6bc4-4184-bb4f-57ebf3c58642"
+			"764bab9c-2161-4b78-b509-e0596a3a6e71" "abd6a0ce-65f0-44fe-8a0d-cf2089c84a73"
+			"ae40593a-f3b7-41e2-bda7-d51880bc642d" "d89083cc-0126-4928-a19f-5e2a6d72f2da"
+			"dd085da5-5a9c-49da-8421-90186d4a1c04" "f9a7c983-9fff-49d5-82cd-5793094b9cd1"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell15']"
+		(uuid "18679ac6-a97d-4932-bba0-3b6aaf6212e7")
+		(members "206145a5-7ce3-467e-883c-4be9cd06393c" "22cb15dc-5a78-46d6-85a1-bf01c2614b43"
+			"5e6066ed-9406-414c-87a7-2622adf1d42d" "647a1530-6b9d-4a38-afc5-7d7aa11bafe3"
+			"8d1aa01c-04da-4a5a-ad17-4edaef6e2592" "b01b73e8-0ef1-4298-abec-a8d522b65d5e"
+			"b96faddf-f80a-47a5-b6fc-d57f154bf330" "e6c8d3ab-5e50-4f8e-b54c-442c3de9ed2c"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell1']"
+		(uuid "2a6fdfb5-7bc6-42cb-ab3d-03b46b4bb25d")
+		(members "1b4cdca2-4532-4e4d-bc25-b7a08ca21f9d" "238d9402-52cb-4cb7-923b-aabd13e0f54e"
+			"23ba77f7-58b2-4e9c-8c75-376f4f33cd6d" "4bca56a8-46ef-41aa-b3d6-c0982306d985"
+			"666d403d-4c1c-4318-9b23-b002ae2c7602" "ca66c05c-478b-4229-856e-a2d512fce806"
+			"e5c13378-3812-40f6-9ac7-2e6bb5f0d3ab" "f982a888-a0f6-442c-a554-bd97ac509103"
 		)
 	)
 	(group ""
@@ -63068,68 +63110,52 @@
 			"87dc1bda-4551-44b5-941a-01bd51e43c88"
 		)
 	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell4']"
-		(uuid "3f19cd59-e9e1-4ca3-97e6-64139e02d9d1")
-		(members "1994230b-32af-403b-8f19-280be868b478" "2f7cc796-0425-4861-8f96-0d4435a2bf82"
-			"4b982ebc-42bd-49aa-872f-5fb57cbacac6" "7b2226f5-7fdf-4878-bb79-f005cd8b3f4f"
-			"a442e8e0-e54e-4541-b4a1-5e741225cc89" "c7856e5d-0a60-41c1-90dc-bb1c4f724075"
-			"ca27663c-b15a-49dd-a63e-86610321cb8a" "d103cd1f-418a-4f83-8bca-e62ea8e2ed5e"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell12']"
-		(uuid "4f3046b7-bad4-413a-bed8-5c67500795d5")
-		(members "028d34d1-c47d-47ec-b607-3f9c308ac4aa" "28a0c911-1bf8-4153-bd5e-fd33fbc00fdd"
-			"4e6810c5-67bf-4700-b04f-c12a8ece82bf" "78e87f00-a70c-436f-91ef-a86a8550c990"
-			"9687a165-9aca-458c-bd1e-a29950a2035e" "9c2d16c6-923e-4652-9074-2a90b71f3060"
-			"da1418ef-7ec3-411e-b63d-01c4d4dbee28" "da4753b3-a99e-4bcf-bb38-d828f20cd7a2"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell1']"
-		(uuid "59e82bc1-8362-4b79-b1c5-97c8653a43c9")
-		(members "1b4cdca2-4532-4e4d-bc25-b7a08ca21f9d" "238d9402-52cb-4cb7-923b-aabd13e0f54e"
-			"23ba77f7-58b2-4e9c-8c75-376f4f33cd6d" "4bca56a8-46ef-41aa-b3d6-c0982306d985"
-			"666d403d-4c1c-4318-9b23-b002ae2c7602" "ca66c05c-478b-4229-856e-a2d512fce806"
-			"e5c13378-3812-40f6-9ac7-2e6bb5f0d3ab" "f982a888-a0f6-442c-a554-bd97ac509103"
-		)
-	)
-	(group "'switch_cell0'"
-		(uuid "5bab8f0e-55b4-476e-8498-6da8502068e7")
-		(members "05f97040-5a6c-427e-bedc-3dc816f619ab" "22d32f2e-d83c-4895-8d7d-3a93f316c4d2"
-			"31be58bb-d57e-4064-8afd-8c9d6cbf939e" "46290e52-a399-46f1-a9c9-66fc39638118"
-			"4718d849-3012-4ef8-81bc-28a204d02dc5" "781fbb77-2ae6-417c-bace-8f874f1663dc"
-			"aa94c2f1-88a1-4127-ac4c-27bdd2e8f4d9" "d6feed1f-b2a9-4021-b524-acf14e6b9b90"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell15']"
-		(uuid "6df4aa82-470c-4870-a85d-069794665f5f")
-		(members "206145a5-7ce3-467e-883c-4be9cd06393c" "22cb15dc-5a78-46d6-85a1-bf01c2614b43"
-			"5e6066ed-9406-414c-87a7-2622adf1d42d" "647a1530-6b9d-4a38-afc5-7d7aa11bafe3"
-			"8d1aa01c-04da-4a5a-ad17-4edaef6e2592" "b01b73e8-0ef1-4298-abec-a8d522b65d5e"
-			"b96faddf-f80a-47a5-b6fc-d57f154bf330" "e6c8d3ab-5e50-4f8e-b54c-442c3de9ed2c"
-		)
-	)
 	(group "Replicated Group ['interface', 'switch_board', 'switch_cell2']"
-		(uuid "775dae53-fbf0-463b-ab79-eddac19a4093")
+		(uuid "4410f0cb-162a-4646-8206-8dcd18069e3a")
 		(members "1ef7b7dc-343e-4e44-aa86-ea0a8b28c127" "4cbd3471-4e9a-4f49-9572-a3e22f4dd197"
 			"5be5911f-bfc3-45ac-95b4-2346681986ca" "6b8b3c12-abf9-44f5-b8c9-ed90ec2324d6"
 			"9b622f60-903f-4b6b-bac4-01dccdd7cbb4" "c19a1bd6-9e74-4b62-9810-d2e4a69d747b"
 			"e79d0e11-5629-4305-bbf5-3f9ad573a526" "fa328316-dc57-4d64-9cc0-4e1fac8df889"
 		)
 	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell12']"
+		(uuid "4522095d-b70a-434a-ae77-4a37320bfde1")
+		(members "028d34d1-c47d-47ec-b607-3f9c308ac4aa" "28a0c911-1bf8-4153-bd5e-fd33fbc00fdd"
+			"4e6810c5-67bf-4700-b04f-c12a8ece82bf" "78e87f00-a70c-436f-91ef-a86a8550c990"
+			"9687a165-9aca-458c-bd1e-a29950a2035e" "9c2d16c6-923e-4652-9074-2a90b71f3060"
+			"da1418ef-7ec3-411e-b63d-01c4d4dbee28" "da4753b3-a99e-4bcf-bb38-d828f20cd7a2"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell4']"
+		(uuid "475534be-4f5d-4727-88d0-667c08aaa8fc")
+		(members "1994230b-32af-403b-8f19-280be868b478" "2f7cc796-0425-4861-8f96-0d4435a2bf82"
+			"4b982ebc-42bd-49aa-872f-5fb57cbacac6" "7b2226f5-7fdf-4878-bb79-f005cd8b3f4f"
+			"a442e8e0-e54e-4541-b4a1-5e741225cc89" "c7856e5d-0a60-41c1-90dc-bb1c4f724075"
+			"ca27663c-b15a-49dd-a63e-86610321cb8a" "d103cd1f-418a-4f83-8bca-e62ea8e2ed5e"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell7']"
+		(uuid "57663aff-76e5-4fe5-9702-09547697fc63")
+		(members "22f36bc9-2fc1-4a8f-8877-23a30b85e278" "2cd4605c-fc82-4d3a-b09f-5f972717bdcb"
+			"48d4a5e8-5e87-470f-b0c0-f778fc7c08c3" "5c98c50b-215a-401c-9e77-6a5ea54ced6e"
+			"62096a6b-88d2-4f21-b86c-ae70bed38633" "6b2e5124-539e-4307-9246-8d838bcfbcb1"
+			"c361a2f4-2626-46a0-89d3-2d096438aebf" "d2d5aab7-c89e-4492-b543-b67c7b06a2a0"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell14']"
+		(uuid "5cc639d9-51f1-47de-afa1-71bb74169a2f")
+		(members "648fc1e0-12df-4bb7-b5f5-02d5f76e12f9" "731645a5-e74a-473a-aec8-5bc9d8c2c343"
+			"7d22545e-8649-4f6e-8dc3-cbc51010d540" "9932c701-e25e-4dd3-9099-20ed41fa1380"
+			"a4ffd84c-5923-42b8-8a80-ee0cce33bac6" "a9a2d012-6e85-4d03-9d2b-208624ba46fc"
+			"b7f51a9b-fdfb-4db7-a5fe-00c1b0485a07" "f044dede-03c4-4e9e-9c2f-c3179a3b56fc"
+		)
+	)
 	(group "Replicated Group ['interface', 'switch_board', 'switch_cell6']"
-		(uuid "7955cbb2-59e9-4a79-8494-ab2168f99ee0")
+		(uuid "786dbb93-421b-4b78-ba40-7a6f756b3abb")
 		(members "156e1b9a-d2ef-4618-8d10-62a83788c21b" "2eb8751a-afa5-4c46-b880-ae37fdf708d9"
 			"36a5b459-21f7-460f-94ab-2ffe9a9c191e" "49036eab-da46-4e2b-983b-a0ef48a7b847"
 			"5ce2784d-b469-4116-ad9e-f9d59c384c81" "94985b5e-cbab-45b2-aa3e-80c9301d995a"
 			"cce69b8e-ecdd-4c0d-a564-cd1667b8d50e" "eb8768a0-a133-461c-985c-c155736d7d9d"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell5']"
-		(uuid "819f724c-c66e-4705-9bfd-f7acd0e92352")
-		(members "0f98d838-5aaa-485c-9b3e-6a5d1ed65b71" "19fe9ae0-8b7e-46e7-a25e-8b3fb9265770"
-			"65c25be1-fb8f-4bd5-aac1-a3f43ce7b43a" "7e0d2561-74c0-4417-b666-8faafd263d5b"
-			"8591a236-36e5-4952-ad16-b0933d686f8b" "ad5df96e-8726-4ae5-8462-482d59d53cd9"
-			"b03a0146-e204-4707-bfb2-b761dc920a11" "d4292629-075c-4480-b2d1-03ea855bc746"
 		)
 	)
 	(group ""
@@ -63138,44 +63164,20 @@
 			"d040823e-dd00-4877-9298-939a8c8d41c4"
 		)
 	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell14']"
-		(uuid "9e01fa8a-b14a-4b9d-ba15-6bd3c99d3890")
-		(members "648fc1e0-12df-4bb7-b5f5-02d5f76e12f9" "731645a5-e74a-473a-aec8-5bc9d8c2c343"
-			"7d22545e-8649-4f6e-8dc3-cbc51010d540" "9932c701-e25e-4dd3-9099-20ed41fa1380"
-			"a4ffd84c-5923-42b8-8a80-ee0cce33bac6" "a9a2d012-6e85-4d03-9d2b-208624ba46fc"
-			"b7f51a9b-fdfb-4db7-a5fe-00c1b0485a07" "f044dede-03c4-4e9e-9c2f-c3179a3b56fc"
+	(group "switch_cell0"
+		(uuid "a78c92fe-5937-4794-a044-a3941659fca1")
+		(members "05f97040-5a6c-427e-bedc-3dc816f619ab" "22d32f2e-d83c-4895-8d7d-3a93f316c4d2"
+			"31be58bb-d57e-4064-8afd-8c9d6cbf939e" "46290e52-a399-46f1-a9c9-66fc39638118"
+			"4718d849-3012-4ef8-81bc-28a204d02dc5" "781fbb77-2ae6-417c-bace-8f874f1663dc"
+			"aa94c2f1-88a1-4127-ac4c-27bdd2e8f4d9" "d6feed1f-b2a9-4021-b524-acf14e6b9b90"
 		)
 	)
 	(group "Replicated Group ['interface', 'switch_board', 'switch_cell11']"
-		(uuid "b7f5e5f5-2a6a-4a82-b1a8-d89c6b7478d1")
+		(uuid "d22e8db1-b49c-4de9-8b72-ca203f3213d2")
 		(members "0d5eddca-245d-4183-b893-4ca587a3db0b" "4c21d2ce-9241-4925-bb3e-804dad66cb7f"
 			"63945ea4-7516-49a2-8f09-9effd7346da8" "678e31f7-88a0-443f-9791-9098f403ab6e"
 			"7d00a58c-765f-4c59-b4f2-064c8dfe051b" "bd95c7a6-6a02-48cb-ba51-fec7c5afb279"
 			"c64030de-c6ec-4d65-84b8-45c8bd36951f" "ec239ee7-2f97-4e9e-9715-e514fd27711a"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell3']"
-		(uuid "cc270614-da1d-4306-a0df-c0dbbd0e09af")
-		(members "47ab6346-9350-4ee3-8ba3-3ed65de2516d" "5fea27bc-5137-4bf3-bafa-77ca4ed6bae3"
-			"7181401d-52e3-4fa6-97ea-8a620e6bac57" "76a177e8-4dee-4c44-aa06-9cee5d10cfd4"
-			"918314a2-b970-4124-bf71-4bfb03adf482" "c5bf27f8-211d-45f1-99fd-42a8e5021676"
-			"e35416ab-8341-4b2a-ba42-bc11b462aa09" "fea0f354-dce5-4978-af55-7933f8ab7937"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell10']"
-		(uuid "d5db599a-d3ef-432d-a61a-af8fc1c2669f")
-		(members "6d5b3052-12bc-496d-8bac-20fba7cce601" "70ab2ba8-6bc4-4184-bb4f-57ebf3c58642"
-			"764bab9c-2161-4b78-b509-e0596a3a6e71" "abd6a0ce-65f0-44fe-8a0d-cf2089c84a73"
-			"ae40593a-f3b7-41e2-bda7-d51880bc642d" "d89083cc-0126-4928-a19f-5e2a6d72f2da"
-			"dd085da5-5a9c-49da-8421-90186d4a1c04" "f9a7c983-9fff-49d5-82cd-5793094b9cd1"
-		)
-	)
-	(group "Replicated Group ['interface', 'switch_board', 'switch_cell8']"
-		(uuid "df8e6e99-9d04-4979-b4ca-92f76dd1e7df")
-		(members "47ef78a8-fad5-4ab8-a0e1-c029aa12c7d9" "4e2914c8-1dee-491d-a7e2-c8b7427a0935"
-			"50e844ff-cb42-4341-abe5-5ab9db454907" "536f03b0-8bb7-4ccc-a68b-d2b586e23647"
-			"743167f6-ec5a-44cf-b160-86e94ca0a4f8" "7ee98763-a0f0-43fb-99af-6464fdac14dc"
-			"b61250f2-1e8f-4ae2-a031-aa64f3d99ae3" "ba90a390-5a2c-49ca-95a4-8919d2cda3d5"
 		)
 	)
 	(group ""
@@ -63191,6 +63193,14 @@
 			"9c2d6176-9e60-497f-bc3b-d9aa932c8b46" "d3da57b7-5394-44a8-b3bf-be323965216e"
 			"da65cd4c-b0eb-4a3a-93a9-415156c08b6c" "fd65d24f-c74d-4efa-96fe-1d3aff8b6b69"
 			"ff0c55d6-6bdd-4777-84cb-5d6940a3337d"
+		)
+	)
+	(group "Replicated Group ['interface', 'switch_board', 'switch_cell3']"
+		(uuid "ec4ec641-b537-49c9-845b-ac994ed6f38d")
+		(members "47ab6346-9350-4ee3-8ba3-3ed65de2516d" "5fea27bc-5137-4bf3-bafa-77ca4ed6bae3"
+			"7181401d-52e3-4fa6-97ea-8a620e6bac57" "76a177e8-4dee-4c44-aa06-9cee5d10cfd4"
+			"918314a2-b970-4124-bf71-4bfb03adf482" "c5bf27f8-211d-45f1-99fd-42a8e5021676"
+			"e35416ab-8341-4b2a-ba42-bc11b462aa09" "fea0f354-dce5-4978-af55-7933f8ab7937"
 		)
 	)
 )
